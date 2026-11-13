@@ -55,25 +55,31 @@
       'Saída: '+d.origem,'Chegada: '+d.destino,'Data: '+dataPt(d.data),'Valor informado: '+moeda(d.valor),'',
       'Comprovante simples. Não é nota fiscal nem confirmação de pagamento.'].filter(x=>x!==null).join('\n');
   }
-  // A small single-page PDF container for a locally rendered JPEG. No uploads or remote services.
   function pdfJpeg(jpeg,width,height,paper={width:595.28,height:841.89}){
-    if(!Number.isFinite(paper.width)||!Number.isFinite(paper.height)||paper.width<=0||paper.height<=0||paper.width>14400||paper.height>14400)throw new Error('Tamanho de PDF inválido.');
-    const pageW=paper.width.toFixed(2),pageH=paper.height.toFixed(2);
+    return pdfJpegPages([{jpeg,width,height,paper}]);
+  }
+  // Each locally rendered JPEG becomes one page of the PDF.
+  function pdfJpegPages(pages){
     const encoder=new TextEncoder(),parts=[],offsets=[0];let size=0;
     const add=p=>{const b=typeof p==='string'?encoder.encode(p):p;parts.push(b);size+=b.length;};
     const obj=(n,s)=>{offsets[n]=size;add(n+' 0 obj\n'+s+'\nendobj\n');};
     add('%PDF-1.4\n');
     obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
-    obj(2,'<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
-    obj(3,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+pageW+' '+pageH+'] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>');
-    offsets[4]=size;add('4 0 obj\n<< /Type /XObject /Subtype /Image /Width '+width+' /Height '+height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpeg.length+' >>\nstream\n');
-    add(jpeg);add('\nendstream\nendobj\n');
-    const stream='q\n'+pageW+' 0 0 '+pageH+' 0 0 cm\n/Im0 Do\nQ\n';
-    obj(5,'<< /Length '+encoder.encode(stream).length+' >>\nstream\n'+stream+'endstream');
-    const start=size;add('xref\n0 6\n0000000000 65535 f \n');
-    for(let i=1;i<=5;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');
-    add('trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF');
+    obj(2,'<< /Type /Pages /Kids ['+pages.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] /Count '+pages.length+' >>');
+    pages.forEach(({jpeg,width,height,paper},i)=>{
+      if(!Number.isFinite(paper.width)||!Number.isFinite(paper.height)||paper.width<=0||paper.height<=0||paper.width>14400||paper.height>14400)throw new Error('Tamanho de PDF inválido.');
+      const pageW=paper.width.toFixed(2),pageH=paper.height.toFixed(2);
+      const page=3+i*3,image=page+1,contents=page+2;
+      obj(page,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+pageW+' '+pageH+'] /Resources << /XObject << /Im0 '+image+' 0 R >> >> /Contents '+contents+' 0 R >>');
+      offsets[image]=size;add(image+' 0 obj\n<< /Type /XObject /Subtype /Image /Width '+width+' /Height '+height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpeg.length+' >>\nstream\n');
+      add(jpeg);add('\nendstream\nendobj\n');
+      const stream='q\n'+pageW+' 0 0 '+pageH+' 0 0 cm\n/Im0 Do\nQ\n';
+      obj(contents,'<< /Length '+encoder.encode(stream).length+' >>\nstream\n'+stream+'endstream');
+    });
+    const count=offsets.length,start=size;add('xref\n0 '+count+'\n0000000000 65535 f \n');
+    for(let i=1;i<count;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');
+    add('trailer\n<< /Size '+count+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF');
     const out=new Uint8Array(size);let pos=0;for(const b of parts){out.set(b,pos);pos+=b.length;}return out;
   }
-  return {MENSAGEM,centavos,moeda,mascaraMoeda,cliente,comparar,corrida,mensagem,dataPt,pdfJpeg};
+  return {MENSAGEM,centavos,moeda,mascaraMoeda,cliente,comparar,corrida,mensagem,dataPt,pdfJpeg,pdfJpegPages};
 });

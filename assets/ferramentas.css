@@ -10,6 +10,9 @@
 #mn .gasto-check input[type="checkbox"]{appearance:auto!important;-webkit-appearance:checkbox!important;padding:0!important;width:20px!important;height:20px!important;min-height:20px;border-radius:4px}
 #mn input:disabled{opacity:.5}
 .tools-ride-menu{margin-bottom:20px}
+.tools-ride-menu [data-tool="listas-corridas"]{grid-column:1/-1}
+.tools-ride-list-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:10px;margin-bottom:10px;border-bottom:1px dashed #9bafc8}
+.tools-ride-list-row .tools-client-icon{flex-shrink:0}
 .tools-form select{width:100%;min-width:0;background:#071426;border:1px solid #344962;border-radius:12px;padding:14px;color:#fff;font:inherit;font-size:16px;box-sizing:border-box}
 #toolsClients,#toolsReceipts{margin-top:20px}
 .gasto-check{display:flex;align-items:center;gap:10px;margin:12px 0;color:#d5e3f3;font-size:13px;line-height:1.5}
@@ -84,3 +87,61 @@ html.tmycar-splash #nav,html.tmycar-splash #fabGasto{visibility:hidden!important
 .sheet.sheet{visibility:hidden;will-change:auto;transition:transform .22s cubic-bezier(.32,.72,0,1),visibility 0s .22s}
 .sheet.sheet.preparando,.sheet.sheet.on{visibility:visible;will-change:transform;transition-delay:0s}
 @media(prefers-reduced-motion:reduce){.sheet.sheet{transition:none}}
+
+.trip-checks{display:grid;gap:10px;margin:8px 0}.tools-form .trip-check{display:flex;flex-direction:row;align-items:center;gap:12px;text-align:left;padding:14px;border:1px solid var(--line,rgba(140,165,200,.2));border-radius:14px}
+.tools-form .trip-check input{appearance:auto!important;width:21px!important;height:21px!important;min-height:0!important;padding:0!important;flex:0 0 21px;accent-color:#1686dd}
+#s-viagem #tripForm input:not([type=checkbox]){background:var(--trip-field-bg,#071426)!important;color:var(--trip-field-ink,#e7eef8)!important;border:1px solid #344962!important;text-align:center;color-scheme:dark}
+#s-viagem #tripForm>label{text-align:center}
+:root:is(#tmycar-theme,html):is(#theme-colors,html)[data-theme=light] #tripForm input:not([type=checkbox]){background:#fff!important;color:#172d45!important;border-color:#c9d7e7!important;color-scheme:light}
+.trip-note{text-align:center;padding:16px;border-radius:14px;background:rgba(30,140,240,.08);line-height:1.5}.trip-note p{margin:6px 0}.trip-saved{display:flex;align-items:center;gap:8px;margin-top:12px}.trip-saved .tools-card{flex:1;min-width:0}.trip-saved strong{overflow-wrap:anywhere}.trip-delete{border:1px solid rgba(235,90,115,.3);border-radius:12px;background:rgba(235,90,115,.08);color:#d85a71;width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center}.trip-delete svg{width:20px;height:20px}
+
+html[data-theme=light]{--trip-field-bg:#fff;--trip-field-ink:#172d45}
+/* Compact trip archive: card actions stay separate from the edit target. */
+.trip-toolbar{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,1fr);align-items:stretch;gap:8px;margin-bottom:12px}
+#s-viagens .trip-toolbar .tools-action{margin:0;padding:12px 8px;min-height:46px}
+#s-viagens #tripYear{min-width:0;width:100%;padding:8px 2px;border:1px solid #344962;border-radius:12px;background:var(--trip-field-bg,#071426);color:var(--trip-field-ink,#e7eef8);font:inherit;font-size:13px;text-align:center;color-scheme:dark}
+.trip-saved{gap:8px;margin-top:8px}.trip-card-body{position:relative;flex:1;min-width:0}
+#s-viagens .trip-card-body .tools-card{width:100%;margin:0;padding:10px 34px;min-height:78px;text-align:center;justify-content:center;border-radius:14px}
+#s-viagens .trip-card-body strong{font-size:14px;line-height:1.3}.trip-card-body .tools-card>span{width:100%;text-align:center}.trip-card-body small{font-size:11px;line-height:1.35;margin-top:3px}.trip-progress{margin-top:3px}
+.trip-card-body .trip-delete{position:absolute;top:2px;right:2px;width:32px;height:34px;padding:7px;background:transparent;border:0}.trip-delete svg{width:17px;height:17px}
+.trip-finish{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;flex:0 0 48px;width:48px;min-height:48px;padding:4px 2px;border:1px solid #315577;border-radius:12px;background:rgba(30,140,240,.08);color:#55b8ff;font:inherit;cursor:pointer}
+.trip-finish svg{width:21px;height:21px}.trip-finish span{font-size:10px}.trip-finish.is-done{color:#32cf8a;border-color:rgba(50,207,138,.35);background:rgba(50,207,138,.1);opacity:1;cursor:default}
+html[data-theme=light] #s-viagens #tripYear{color-scheme:light;border-color:#c9d7e7}html[data-theme=light] .trip-finish{color:#216298;border-color:#b8cde0}html[data-theme=light] .trip-finish.is-done{color:#14734c;border-color:#a3d8bd}
+
+#s-viagem #tripType{width:100%;min-height:44px;padding:10px 12px;text-align:center;text-align-last:center;border-radius:12px;border:1px solid #344962;background:var(--trip-field-bg,#071426);color:var(--trip-field-ink,#e7eef8);font:inherit;color-scheme:dark}
+html[data-theme=light] #s-viagem #tripType{border-color:#c9d7e7;color-scheme:light}
+
+/* Ride lists: compact card controls and centered entry fields. */
+#s-listas-corridas .tools-form label,#s-listas-corridas .tools-form input,
+#s-lista-corridas .tools-form label,#s-lista-corridas .tools-form input,
+#rideListEntries,#rideLists .tools-vehicle{text-align:center}
+#s-lista-corridas input::-webkit-date-and-time-value{text-align:center}
+.tools-ride-list-controls{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin:-8px -6px 4px 0}
+.tools-ride-list-edit{font:inherit;font-size:13px;color:inherit;background:transparent;border:1px solid var(--line,#344962);border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer}
+#rideLists .tools-saved-ride-list{padding:14px}
+#rideLists .tools-saved-ride-list h3{margin:0 0 6px;font-size:16px}
+#rideLists .tools-saved-ride-list p{margin:6px 0 10px}
+#rideLists .tools-saved-ride-list>.tools-action{margin-top:0;padding:10px 14px}
+.tools-ride-times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#rideListEntries .tools-ride-list-row>div{flex:1;min-width:0;white-space:pre-line;overflow-wrap:anywhere}
+#rideListEntries .tools-ride-list-row{padding-left:50px}
+#rideListEntries>strong{display:block;text-align:center}
+@media(max-width:340px){.tools-ride-times{grid-template-columns:1fr}}
+
+/* List actions share the available width after the gap, inside the card. */
+.tools-ride-list-actions{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:8px}
+#rideLists .tools-ride-list-actions>.tools-action{width:100%;min-width:0;margin:0;padding:10px 6px;box-sizing:border-box;min-height:44px;font-size:14px;line-height:1.3}
+.tools-ride-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#rideListEntry .tools-ride-pair label,#rideListEntry .tools-ride-times label{min-width:0}
+#rideListEntry .tools-ride-pair input{padding-left:6px;padding-right:6px}
+#rideListEntries .tools-ride-list-row{position:relative;display:block;padding:8px 0 14px;line-height:1.65}
+#rideListEntries .tools-ride-list-row>div{padding:0 30px;font-size:14px}
+#rideListEntries .tools-ride-list-row>.tools-client-icon{position:absolute;right:-12px;top:50%;transform:translateY(-50%)}
+@media(max-width:340px){.tools-ride-pair{grid-template-columns:1fr}}
+
+.tools-saved-list-heading{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;align-items:center;gap:4px}
+#rideLists .tools-saved-list-heading h3{grid-column:2;margin:0;font-size:16px}
+.tools-saved-list-heading .tools-ride-list-controls{grid-column:3;margin:0;align-self:center}
+#rideListEntries .tools-ride-list-row{min-height:88px;box-sizing:border-box}
+#rideListEntries .tools-ride-list-row>.tools-ride-entry-controls{position:absolute;right:-12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:0;padding:0;width:40px}
+.tools-ride-entry-controls .tools-client-icon{margin:0}

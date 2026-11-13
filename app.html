@@ -1,23 +1,25 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8">
+<html lang="pt-BR"><head>
+<script>window.TMYCAR_BOOT_AT=performance.now();</script>
+<script src="assets/engagement.js?web=1634"></script><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="Acompanhe manutenções, quilometragem e gastos do seu carro com o TMy Car.">
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#02294B">
-<script src="./assets/theme.js?v=3"></script>
+<script src="./assets/theme.js?web=1634"></script>
 <meta name="application-name" content="TMy Car">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="TMy Car">
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="stylesheet" href="./assets/ferramentas.css?v=9">
-<script src="./assets/ferramentas.js?v=5"></script>
-<script src="./assets/gastos.js?v=1"></script>
-<script src="./assets/postos.js?v=7"></script>
-<script src="./assets/ferramentas-ui.js?v=10"></script>
-<script src="./assets/transferencia.js?v=1"></script>
-<script src="./assets/transferencia-ui.js?v=1"></script>
+<link rel="stylesheet" href="./assets/ferramentas.css?web=1634">
+<script src="./assets/ferramentas.js?web=1634"></script>
+<script src="./assets/gastos.js?web=1634"></script>
+<script src="./assets/viagens.js?web=1634"></script>
+<script src="./assets/ferramentas-ui.js?web=1634"></script>
+<script src="./assets/transferencia.js?web=1634"></script>
+<script src="./assets/transferencia-ui.js?web=1634"></script>
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="preload" as="image" href="./assets/splash-screen-fullscreen-v2.webp" fetchpriority="high">
@@ -28,7 +30,8 @@
   <script>
 document.documentElement.classList.add('tmycar-splash');
   </script>
-<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap');
+<link rel="stylesheet" href="./assets/fonts/fonts.css?web=1634">
+<style>
 
 :root{
   --ink:#E8EDF5; --muted:#93A6C4; --dim:#6E82A3;
@@ -1460,14 +1463,7 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
 .sv-acoes{display:flex;flex-shrink:0;gap:6px}.sv-acoes button{padding:10px;border-radius:10px;border:1px solid rgba(0,153,255,.3);background:rgba(0,153,255,.08);color:#39b5ff;cursor:pointer;font:inherit;font-size:12px}
 #s-servicos .section-title,#s-servico-form .section-title{text-align:center}
 .ev-note{font-size:12px;line-height:1.6;color:var(--muted);text-align:center;margin-bottom:16px}
-</style><script src="assets/manutencao.js?v=2"></script><script src="assets/admob.js?v=20261021-actions"></script><script src="vendor/firebase-12.18.0/firebase-app-compat.js"></script>
-<script src="vendor/firebase-12.18.0/firebase-app-check-compat.js"></script>
-<script src="vendor/firebase-12.18.0/firebase-auth-compat.js"></script>
-<script src="vendor/firebase-12.18.0/firebase-firestore-compat.js"></script>
-<script src="vendor/firebase-12.18.0/firebase-messaging-compat.js"></script>
-<script src="vendor/firebase-12.18.0/firebase-functions-compat.js"></script>
-
-<style id="gastos-ref-v2">
+</style><script src="assets/manutencao.js?web=1634"></script><script src="assets/admob.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-app-compat.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-app-check-compat.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-auth-compat.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-firestore-compat.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-messaging-compat.js?web=1634"></script><script src="./vendor/firebase-12.18.0/firebase-functions-compat.js?web=1634"></script><style id="gastos-ref-v2">
 /* GASTOS — composição baseada na referência enviada */
 #s-gastos .ghead{padding:18px 22px 14px;position:relative}
 #s-gastos .ghead-top{margin:0 0 22px;justify-content:center}
@@ -1690,15 +1686,15 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
 .sw-toggle::after{width:22px!important;height:22px!important;top:2.5px!important;left:2.5px!important}
 .sw-toggle.on::after{transform:translateX(21px)!important}
 /* Antes de começar: uma única superfície, sem o vidro interno desalinhado */
-#s-termos .terms-consent-card{padding:0!important;overflow:hidden;text-align:left!important}
-#s-termos .terms-consent-row{
+#s-identidade .terms-consent-card{margin-top:12px;padding:0!important;overflow:hidden;text-align:left!important}
+#s-identidade .terms-consent-row{
   display:grid!important;grid-template-columns:minmax(0,1fr) 48px;align-items:center!important;
   gap:14px!important;width:100%;margin:0!important;padding:16px!important;
   border:0!important;border-radius:0!important;background:transparent!important;
   box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
 }
-#s-termos .terms-consent-copy{min-width:0;text-align:left}
-#s-termos .terms-consent-row .sw-toggle{margin:0!important;justify-self:end}
+#s-identidade .terms-consent-copy{min-width:0;text-align:left}
+#s-identidade .terms-consent-row .sw-toggle{margin:0!important;justify-self:end}
 /* Planos: em Ajustes fica só uma entrada segura; as opções vivem em tela própria */
 #s-config .plan-entry{
   width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) 20px;align-items:center;
@@ -2070,8 +2066,12 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
 #s-avisos .avisos-veiculo-titulo{justify-content:center!important;text-align:center!important;flex-wrap:wrap}
 /* ================= FIM DO FLUXO DE ACESSO ================= */
 </style>
-<link rel="stylesheet" href="./assets/theme.css?v=3">
-</head>
+<link rel="stylesheet" href="./assets/theme.css?web=1634">
+<style>
+#s-notificacoes .notification-option .pico{width:45px;height:45px;min-width:45px;flex:0 0 45px;display:flex;align-items:center;justify-content:center;}
+#s-notificacoes .notification-option .pico svg.notification-line-icon{display:block!important;width:21px!important;height:21px!important;min-width:21px!important;flex:none;fill:none!important;stroke:currentColor!important;stroke-width:1.6!important;filter:none!important;}
+#s-notificacoes .notification-option .pico svg.notification-line-icon *{fill:none!important;stroke-width:1.6!important;vector-effect:non-scaling-stroke;filter:none!important;}
+</style></head>
 <body>
 
 <div class="hint">Demo navegável do <b>TMy Car</b>. O catálogo de 465 motorizações está embutido — experimente cadastrar um <b>Fiat Uno 2016 1.4</b> e depois trocar para <b>1.3</b>.</div>
@@ -2083,7 +2083,9 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
     <img class="splash-image" src="./assets/splash-screen-fullscreen-v2.webp" alt="" aria-hidden="true" fetchpriority="high">
     <span class="splash-loading" aria-hidden="true"></span>
   </div>
-  <script src="./assets/splash.js"></script>
+  <script src="./assets/plan-display.js?web=1634"></script>
+  <script src="./assets/session-ui.js?web=1634"></script>
+  <script src="./assets/splash.js?web=1634"></script>
   <noscript><style>.splash{display:none!important}</style></noscript>
 
   <div class="island"></div>
@@ -2097,30 +2099,10 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
   <div class="screens">
 
     <!-- ================= BOAS-VINDAS ================= -->
-    <div class="screen active" id="s-bemvindo">
-      <div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:14px 26px 10px;overflow-y:auto">
-        <div style="text-align:center">
-          <div style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);font-weight:700">
-            T<b style="color:#0088ff;text-shadow:0 0 8px rgba(0,136,255,.45)">My</b> Car</div>
-          <h1 style="font-size:24px;font-weight:800;letter-spacing:-.03em;margin:10px 0 8px;line-height:1.2">
-            O adesivo do seu<br>para-brisa online</h1>
-          <p style="font-size:15px;color:#0088ff;font-weight:600;letter-spacing:.01em;margin:0 0 12px;text-shadow:0 0 10px rgba(0,136,255,.35)">
-            Manutenção na palma da mão</p>
-          <p style="font-size:13.5px;color:var(--muted);line-height:1.6;max-width:33ch;margin:0 auto">
-            São <b style="color:var(--ink)"><span id="totalMarcas">43</span> marcas no catálogo</b>, com acompanhamento para combustão, híbridos e elétricos. Organize a manutenção conforme o manual do seu veículo.</p>
-        </div>
-      </div>
-      <div class="cta-wrap">
-        <p style="margin:0 0 14px;text-align:center;color:#19a7ff;font-size:11.5px;font-weight:400;line-height:1.45;letter-spacing:.01em;text-shadow:0 0 10px rgba(0,153,255,.48)">
-          O histórico do seu carro a um clique.</p>
-        <button class="cta" onclick="go('conta')">Começar</button>
-      </div>
-    </div>
-
     <!-- ================= ENTRAR ================= -->
-    <div class="screen auth-screen" id="s-conta">
+    <div class="screen auth-screen active" id="s-conta">
       <div class="topbar">
-        <div class="topbar-left"><button type="button" class="back" aria-label="Voltar" onclick="go('bemvindo')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="title">Entrar na sua conta</span></div>
+        <div class="topbar-left"><span class="title">Entrar na sua conta</span></div>
       </div>
       <div class="section">
         <div class="auth-intro">
@@ -2293,37 +2275,19 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
             <input id="obSobre" placeholder="Seu sobrenome" autocomplete="family-name" maxlength="40"></div>
         </div>
         <div class="odo-hint" style="text-align:left;margin-top:9px">Só para o app te cumprimentar pelo nome.</div>
-        <div id="obMsgNome"></div>
-      </div>
-      <div class="cta-wrap">
-        <button class="cta" onclick="obNomeOk()">Continuar</button>
-      </div>
-    </div>
 
-    <!-- ================= CONSENTIMENTOS ================= -->
-    <div class="screen" id="s-termos">
-      <div class="topbar">
-        <div class="topbar-left"><button type="button" class="back" aria-label="Voltar" onclick="go('identidade')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="title">Antes de começar</span></div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Obrigatório</div>
         <div class="card terms-consent-card">
           <div class="swrow terms-consent-row" onclick="obTogTermos()">
             <div class="terms-consent-copy"><b>Tenho 18 anos ou mais e aceito os termos</b>
-              <small style="margin-top:4px">Declaro ser maior de idade e aceitar os termos de uso e a política de privacidade. <span style="color:var(--blue);text-decoration:underline" onclick="event.stopPropagation();window.open('./termos.html','tmycar-documentos')">Ler os documentos</span></small></div>
-            <div class="sw-toggle" id="obTermos"></div>
+              <small style="margin-top:4px">Declaro ser maior de idade e aceitar os termos de uso e a política de privacidade. <span style="color:var(--blue);text-decoration:underline" onclick="event.stopPropagation();abrirDocumentoLegal('./termos.html','Termos e privacidade')">Ler os documentos</span></small></div>
+            <button type="button" class="sw-toggle" id="obTermos" aria-label="Aceito os termos e declaro ter 18 anos ou mais" aria-pressed="false"></button>
           </div>
         </div>
-      </div>
 
-      <div class="section">
-        <div class="odo-hint" style="text-align:left"><b style="color:var(--ink)">Compatibilidade:</b> veículos a combustão, híbridos e 100% elétricos, com painel de manutenção conforme a propulsão.</div>
-        <div class="odo-hint" style="text-align:left;margin-top:8px">O plano grátis tem anúncios. No Premium não há nenhum.</div>
+        <div id="obMsgNome" role="status"></div>
       </div>
-
       <div class="cta-wrap">
-        <button class="cta" id="obEntrar" onclick="obConcluir()" style="opacity:.4">Entrar no app</button>
+        <button class="cta" id="obEntrar" onclick="obNomeOk()" style="opacity:.4">Continuar para adicionar veículo</button>
       </div>
     </div>
 
@@ -2554,7 +2518,7 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
           </button>
           <button type="button" class="plan-entry" onclick="go('ferramentas')">
             <span class="plan-entry-icon" id="cfFerramentasEntryIcon"></span>
-            <span class="plan-entry-copy"><b>Ferramentas</b><small>Postos, restaurantes, veículos e mais</small></span>
+            <span class="plan-entry-copy"><b>Ferramentas</b><small>Checklist, combustível, veículos e corridas</small></span>
             <span class="plan-entry-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span>
           </button>
         </div>
@@ -2588,22 +2552,37 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
         <div class="topbar-left"><button type="button" class="back" aria-label="Voltar" onclick="go('config')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="title">Notificações</span></div>
       </div>
       <div class="section">
-        <div class="settings-detail-intro">Escolha como e quando o TMy Car deve lembrar você das próximas manutenções.</div>
+        <div class="settings-detail-intro">Escolha quais avisos deseja receber.</div>
         <div class="notification-options">
-          <div class="nrow notification-option" onclick="togNotif('nGeral')">
-            <span class="pico" id="icNGeral"></span>
-            <div class="nbody"><b>Avisar sobre manutenção</b><small>Se desligar, o app para de lembrar você</small></div>
-            <div class="sw-toggle on" id="nGeral"></div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nGeral" onclick="togNotif('nGeral')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nGeral')}">
+            <span class="pico" id="icNGeral" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nGeral">Todas as notificações</b><small>Ative ou desative todos os avisos</small></div>
+            <div class="sw-toggle on" id="nGeral" aria-hidden="true"></div>
           </div>
-          <div class="nrow notification-option" onclick="togNotif('nData')">
-            <span class="pico" id="icNData"></span>
-            <div class="nbody"><b>15 dias antes do prazo</b><small>Para o que vence por data: óleo, freio e arrefecimento</small></div>
-            <div class="sw-toggle on" id="nData"></div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nData" onclick="togNotif('nData')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nData')}">
+            <span class="pico" id="icNData" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nData">Painel de manutenção</b><small>Todos os itens do painel: avisos por data e quilometragem</small></div>
+            <div class="sw-toggle on" id="nData" aria-hidden="true"></div>
           </div>
-          <div class="nrow notification-option" onclick="togNotif('nKm')">
-            <span class="pico" id="icNKm"></span>
-            <div class="nbody"><b>Ao atualizar o odômetro</b><small>Avisa se a quilometragem já passou de alguma troca</small></div>
-            <div class="sw-toggle on" id="nKm"></div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nKm" onclick="togNotif('nKm')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nKm')}">
+            <span class="pico" id="icNKm" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nKm">Atualizar quilometragem</b><small>Segundas-feiras, às 9h, após 7 dias sem atualizar o km</small></div>
+            <div class="sw-toggle on" id="nKm" aria-hidden="true"></div>
+          </div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nIpva" onclick="togNotif('nIpva')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nIpva')}">
+            <span class="pico" id="icNIpva" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nIpva">IPVA</b><small>7 dias antes e no vencimento, para pagamentos pendentes</small></div>
+            <div class="sw-toggle on" id="nIpva" aria-hidden="true"></div>
+          </div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nMultas" onclick="togNotif('nMultas')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nMultas')}">
+            <span class="pico" id="icNMultas" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nMultas">Multas</b><small>7 dias antes e no vencimento, para pagamentos pendentes</small></div>
+            <div class="sw-toggle on" id="nMultas" aria-hidden="true"></div>
+          </div>
+          <div class="nrow notification-option" role="switch" aria-checked="true" tabindex="0" aria-labelledby="label-nSeguro" onclick="togNotif('nSeguro')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togNotif('nSeguro')}">
+            <span class="pico" id="icNSeguro" aria-hidden="true"></span>
+            <div class="nbody"><b id="label-nSeguro">Seguro</b><small>7 dias antes e no vencimento, para pagamentos pendentes</small></div>
+            <div class="sw-toggle on" id="nSeguro" aria-hidden="true"></div>
           </div>
         </div>
         <div class="security-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 19 6v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6l7-3Z"/><path d="M9.5 12.2 11.2 14l3.7-4"/></svg><span id="nPermissaoStatus">Suas preferências ficam salvas automaticamente.</span></div>
@@ -2908,7 +2887,7 @@ label[for="cPropulsao"],label[for="svNome"],label[for="svKm"],label[for="svData"
 <script id="cat" type="application/json">{"motores":{"fiat_fire":{"n":"Fiat Fire / Fire Evo","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30 ou 15W-40","on":"Fiat / Selenia K","oc":"alta","c":"alta"},"fiat_firefly":{"n":"Fiat Firefly","d":"corrente","km":null,"kmf":null,"o":"0W-20","on":"Fiat 9.55535-GSX / API SP / ILSAC GF-6A","oc":"alta","c":"alta"},"fiat_gse_turbo":{"n":"Fiat GSE Turbo (T3/T4)","d":"corrente","km":null,"kmf":null,"o":"0W-20 ou 0W-30","on":"Fiat / família GSE","oc":"media","c":"alta"},"fiat_etorq":{"n":"Fiat E.torQ","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Fiat / Selenia","oc":"baixa","c":"alta"},"fiat_18_8v":{"n":"Fiat 1.8 8v (Powertrain)","d":"correia_seca","km":60000,"kmf":null,"o":"15W-40 ou 5W-30","on":"Fiat / Selenia","oc":"baixa","c":"alta"},"fiat_multijet":{"n":"Fiat MultiJet (diesel)","d":"correia_seca","km":120000,"kmf":null,"o":"5W-30","on":"Fiat / óleo para diesel","oc":"baixa","c":"media"},"fiat_tigershark":{"n":"Tigershark / MultiAir","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Mopar","oc":"baixa","c":"media"},"vw_ap":{"n":"Volkswagen AP","d":"correia_seca","km":60000,"kmf":null,"o":"15W-40 ou 20W-50","on":"VW 501.01 / 502.00","oc":"baixa","c":"alta"},"vw_ea111":{"n":"Volkswagen EA111","d":"correia_seca","km":90000,"kmf":null,"o":"5W-40","on":"VW 502.00","oc":"media","c":"media"},"vw_ea211":{"n":"Volkswagen EA211 (MPI / MSI / TSI)","d":"correia_seca","km":120000,"kmf":null,"o":"5W-30 ou 5W-40","on":"VW 508.88","oc":"media","c":"alta"},"vw_ea888":{"n":"Volkswagen EA888 2.0 TSI","d":"corrente","km":null,"kmf":null,"o":"5W-40","on":"VW 502.00 / 504.00","oc":"baixa","c":"alta"},"vw_25_5cil":{"n":"Volkswagen 2.5 5 cilindros","d":"corrente","km":null,"kmf":null,"o":"5W-40","on":"VW 502.00","oc":"baixa","c":"alta"},"vw_20_tdi":{"n":"Volkswagen 2.0 TDI (Amarok 4cil)","d":"correia_seca","km":120000,"kmf":null,"o":"5W-30","on":"VW 507.00","oc":"baixa","c":"media"},"vw_30_v6_tdi":{"n":"Volkswagen 3.0 V6 TDI (Amarok)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"VW 507.00","oc":"baixa","c":"media"},"gm_8v":{"n":"Chevrolet Family 1 / SPE-4 / Econoflex (8v)","d":"correia_seca","km":50000,"kmf":null,"o":"5W-30","on":"GM dexos1 / API SN","oc":"baixa","c":"alta"},"gm_ecotec_18":{"n":"Chevrolet Ecotec 1.8 16v","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30","on":"GM dexos1","oc":"baixa","c":"media"},"gm_turbo_10_12":{"n":"Chevrolet 1.0 / 1.2 Turbo (CSS Prime)","d":"correia_banhada_oleo","km":120000,"kmf":240000,"o":"0W-20","on":"GM dexos1 Gen 2 ou superior","oc":"alta","c":"alta"},"gm_14_turbo":{"n":"Chevrolet 1.4 Turbo (Cruze / Tracker)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"GM dexos1","oc":"baixa","c":"alta"},"gm_15_turbo":{"n":"Chevrolet 1.5 Turbo (Equinox)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"GM dexos1","oc":"baixa","c":"alta"},"gm_v6_36":{"n":"Chevrolet V6 3.6 DOHC","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"GM dexos1","oc":"baixa","c":"alta"},"ford_rocam":{"n":"Ford Zetec Rocam","d":"corrente","km":null,"kmf":null,"o":"5W-30 ou 15W-40","on":"Ford WSS-M2C913","oc":"baixa","c":"alta"},"ford_sigma":{"n":"Ford Sigma Ti-VCT (4 cilindros, 16v)","d":"correia_seca","km":100000,"kmf":null,"o":"5W-30","on":"Ford WSS-M2C913-D","oc":"media","c":"media"},"ford_dragon_10":{"n":"Ford Dragon 1.0 Ti-VCT (3 cilindros)","d":"correia_banhada_oleo","km":120000,"kmf":240000,"o":"5W-20","on":"Ford WSS-M2C948-B (atualizada para WSS-M2C960-A1 em 2021)","oc":"alta","c":"alta"},"ford_dragon_15":{"n":"Ford Dragon 1.5 Ti-VCT (3 cilindros)","d":"correia_banhada_oleo","km":120000,"kmf":160000,"o":"5W-20","on":"Ford WSS-M2C948-B (atualizada para WSS-M2C960-A1 em 2021)","oc":"alta","c":"alta"},"ford_duratec":{"n":"Ford Duratec / EcoBoost","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Ford WSS-M2C913-D","oc":"baixa","c":"alta"},"ford_v6_v8":{"n":"Ford V6 / V8 (Coyote, EcoBoost V6)","d":"corrente","km":null,"kmf":null,"o":"5W-20 ou 5W-30","on":"Ford / Motorcraft","oc":"baixa","c":"alta"},"honda_geral":{"n":"Honda (linha geral: L15, R18, K20, K24, i-VTEC)","d":"corrente","km":null,"kmf":null,"o":"0W-20 ou 5W-30","on":"Honda / API SN-SP","oc":"baixa","c":"alta"},"honda_v6":{"n":"Honda V6 (Accord)","d":"correia_seca","km":100000,"kmf":null,"o":"5W-30","on":"Honda","oc":"baixa","c":"media"},"toyota_geral":{"n":"Toyota (linha geral: NR, ZR, AR, GD, V6)","d":"corrente","km":null,"kmf":null,"o":"0W-20 ou 5W-30","on":"Toyota / API SN-SP","oc":"baixa","c":"alta"},"nissan_geral":{"n":"Nissan (linha geral: HR, MR, QR, YD)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Nissan / API SN","oc":"baixa","c":"alta"},"nissan_march_10_16v":{"n":"Nissan 1.0 16v (origem Renault D4D)","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30","on":"Renault RN0700","oc":"baixa","c":"alta"},"hyundai_kappa":{"n":"Hyundai/Kia Kappa","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SP / ILSAC GF-6","oc":"media","c":"alta"},"hyundai_gamma":{"n":"Hyundai/Kia Gamma","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SP / ILSAC GF-6","oc":"media","c":"alta"},"hyundai_nu_smartstream":{"n":"Hyundai/Kia Nu / Smartstream","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SP","oc":"baixa","c":"alta"},"hyundai_beta_20_antigo":{"n":"Hyundai 2.0 (Tucson 1ª geração / i30)","d":"correia_seca","km":90000,"kmf":null,"o":"5W-30","on":"API SN","oc":"baixa","c":"media"},"kia_16_turbo":{"n":"Kia 1.6 Turbo (Sportage novo)","d":"correia_seca","km":90000,"kmf":null,"o":"5W-30","on":"API SP","oc":"baixa","c":"media"},"renault_sce":{"n":"Renault SCe / H4M / B4D","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Renault RN0700","oc":"alta","c":"alta"},"renault_tce":{"n":"Renault TCe 1.3 Turbo","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Renault RN0720","oc":"media","c":"alta"},"renault_d4d":{"n":"Renault D4D 1.0 16v","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30 ou 5W-40","on":"Renault RN0700","oc":"baixa","c":"alta"},"renault_k7m_k4m":{"n":"Renault K7M 1.6 8v / K4M 1.6 16v","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30 ou 5W-40","on":"Renault RN0700","oc":"baixa","c":"alta"},"renault_f4r":{"n":"Renault F4R 2.0 16v","d":"correia_seca","km":60000,"kmf":null,"o":"5W-40","on":"Renault RN0700","oc":"baixa","c":"media"},"renault_m4r":{"n":"Renault M4R 2.0 (Fluence, origem Nissan)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Renault RN0700","oc":"baixa","c":"alta"},"psa_tu_ec5":{"n":"PSA TU / EC5 / EB2 (Peugeot e Citroën aspirados)","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30","on":"PSA B71 2290 / B71 2312","oc":"baixa","c":"alta"},"psa_thp":{"n":"PSA 1.6 THP","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"PSA B71 2290","oc":"baixa","c":"alta"},"mitsubishi_4b1":{"n":"Mitsubishi 4B1 2.0 MIVEC","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SN","oc":"baixa","c":"alta"},"mitsubishi_4g_v6":{"n":"Mitsubishi 4G / 6G (linha antiga e V6)","d":"correia_seca","km":90000,"kmf":null,"o":"5W-30 ou 10W-40","on":"API SN","oc":"baixa","c":"media"},"mitsubishi_diesel":{"n":"Mitsubishi diesel 4 cilindros (4D56, 4N15)","d":"nao_mapeado","km":null,"kmf":null,"o":"5W-30","on":"óleo para diesel","oc":"baixa","c":"baixa"},"jeep_tigershark":{"n":"Jeep Tigershark 2.0 / 2.4","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Mopar / MS-6395","oc":"baixa","c":"media"},"jeep_pentastar":{"n":"Jeep Pentastar V6","d":"corrente","km":null,"kmf":null,"o":"5W-20","on":"Mopar / MS-6395","oc":"baixa","c":"media"},"bmw_geral":{"n":"BMW (linha moderna: N/B series)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"BMW Longlife-01 / LL-04","oc":"baixa","c":"media"},"mercedes_geral":{"n":"Mercedes-Benz (linha moderna)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"MB 229.5 / 229.51","oc":"baixa","c":"media"},"nao_mapeado":{"n":"Não identificado","d":"nao_mapeado","km":null,"kmf":null,"o":null,"on":null,"oc":"baixa","c":"baixa"},"chery_15_asp":{"n":"Chery ACTECO 1.5 aspirado (SQR477F / E4G15)","d":"correia_seca","km":60000,"kmf":null,"o":"5W-30","on":"API SN ou superior","oc":"baixa","c":"alta"},"chery_15_turbo":{"n":"Chery ACTECO 1.5 Turbo (E4T15B / E4T15C)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SN/SP","oc":"baixa","c":"alta"},"chery_16_turbo":{"n":"Chery ACTECO 1.6 Turbo GDI (SQRF4J16)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SP","oc":"baixa","c":"alta"},"ram_hemi_57":{"n":"RAM 5.7 V8 Hemi","d":"corrente","km":null,"kmf":null,"o":"5W-20","on":"Mopar MS-6395","oc":"media","c":"alta"},"ram_cummins_67":{"n":"RAM 6.7 Cummins (diesel)","d":"corrente","km":null,"kmf":null,"o":"15W-40","on":"API CK-4 / Mopar MS-10902","oc":"media","c":"alta"},"ram_hurricane_20":{"n":"RAM 2.0 Turbo (Hurricane 4 / GME T4)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"Mopar MS-6395","oc":"baixa","c":"media"},"ram_22_diesel":{"n":"RAM 2.2 Turbodiesel (Rampage)","d":"nao_mapeado","km":null,"kmf":null,"o":"5W-30","on":"óleo para diesel — confira o manual","oc":"baixa","c":"baixa"},"volvo_vea":{"n":"Volvo Drive-E / VEA (T2 a T8, D2 a D5)","d":"correia_seca","km":150000,"kmf":240000,"o":"0W-20","on":"Volvo VCC RBS0-2AE","oc":"media","c":"alta"},"volvo_5cil":{"n":"Volvo 5 cilindros (linha anterior ao VEA)","d":"correia_seca","km":120000,"kmf":null,"o":"5W-30","on":"Volvo VCC 95200377","oc":"baixa","c":"media"},"vw_30_v6_tfsi":{"n":"Audi 3.0 V6 TFSI","d":"corrente","km":null,"kmf":null,"o":"5W-40","on":"VW 502.00","oc":"baixa","c":"alta"},"jlr_ingenium":{"n":"JLR Ingenium 2.0 (gasolina e diesel)","d":"corrente","km":null,"kmf":null,"o":"0W-20","on":"STJLR.51.5122","oc":"media","c":"alta"},"jlr_v6_v8":{"n":"JLR V6 / V8 (supercharged e diesel)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"STJLR.03.5003","oc":"baixa","c":"alta"},"porsche_geral":{"n":"Porsche (linha moderna, boxer e V6/V8)","d":"corrente","km":null,"kmf":null,"o":"0W-40","on":"Porsche A40","oc":"media","c":"alta"},"subaru_fb":{"n":"Subaru FB / FA (boxer moderno)","d":"corrente","km":null,"kmf":null,"o":"0W-20","on":"API SN / ILSAC GF-5","oc":"media","c":"alta"},"subaru_ej":{"n":"Subaru EJ (boxer da linha antiga)","d":"correia_seca","km":100000,"kmf":null,"o":"5W-30","on":"API SL / SM","oc":"baixa","c":"media"},"suzuki_geral":{"n":"Suzuki (K12/K14/K15, M16, J20)","d":"corrente","km":null,"kmf":null,"o":"0W-20 ou 5W-30","on":"API SN","oc":"baixa","c":"alta"},"alfa_ts":{"n":"Alfa Romeo Twin Spark / JTS (linha antiga)","d":"correia_seca","km":60000,"kmf":null,"o":"5W-40","on":"Selenia","oc":"baixa","c":"media"},"jac_4a9":{"n":"JAC 4A91 / 4A92 (origem Mitsubishi)","d":"corrente","km":null,"kmf":null,"o":"5W-30","on":"API SN","oc":"baixa","c":"media"},"nm_lifan":{"n":"Lifan — motor não conferido","d":"nao_mapeado","km":null,"kmf":null,"o":null,"on":null,"oc":"baixa","c":"baixa"},"nm_effa":{"n":"EFFA — motor não conferido","d":"nao_mapeado","km":null,"kmf":null,"o":null,"on":null,"oc":"baixa","c":"baixa"},"nm_ssangyong":{"n":"SsangYong — motor não conferido","d":"nao_mapeado","km":null,"kmf":null,"o":null,"on":null,"oc":"baixa","c":"baixa"},"nm_troller":{"n":"Troller — motor não conferido","d":"nao_mapeado","km":null,"kmf":null,"o":null,"on":null,"oc":"baixa","c":"baixa"}},"carros":{"Fiat":{"500":[{"m":"1.4 Fire Evo","e":"fiat_fire","c":1.4,"t":false,"a0":2009,"a1":2016}],"Uno":[{"m":"1.0 Fire","e":"fiat_fire","c":1,"t":false,"a0":2004,"a1":2021},{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2010,"a1":2021},{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2017,"a1":2021},{"m":"1.3 Firefly","e":"fiat_firefly","c":1.3,"t":false,"a0":2016,"a1":2021}],"Mobi":[{"m":"1.0 Fire","e":"fiat_fire","c":1,"t":false,"a0":2016,"a1":2024},{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2017,"a1":null}],"Palio":[{"m":"1.0 Fire","e":"fiat_fire","c":1,"t":false,"a0":2001,"a1":2017},{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2004,"a1":2017},{"m":"1.6 E.torQ","e":"fiat_etorq","c":1.6,"t":false,"a0":2012,"a1":2017},{"m":"1.8 8v","e":"fiat_18_8v","c":1.8,"t":false,"a0":2003,"a1":2012},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2010,"a1":2017}],"Palio Weekend":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2004,"a1":2020},{"m":"1.6 E.torQ","e":"fiat_etorq","c":1.6,"t":false,"a0":2012,"a1":2020},{"m":"1.8 8v","e":"fiat_18_8v","c":1.8,"t":false,"a0":2003,"a1":2012}],"Siena":[{"m":"1.0 Fire","e":"fiat_fire","c":1,"t":false,"a0":2001,"a1":2016},{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2004,"a1":2016},{"m":"1.8 8v","e":"fiat_18_8v","c":1.8,"t":false,"a0":2003,"a1":2012}],"Grand Siena":[{"m":"1.0 Fire","e":"fiat_fire","c":1,"t":false,"a0":2012,"a1":2021},{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2012,"a1":2021},{"m":"1.6 E.torQ","e":"fiat_etorq","c":1.6,"t":false,"a0":2012,"a1":2021}],"Strada":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2004,"a1":2020},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2010,"a1":2020},{"m":"1.3 Firefly","e":"fiat_firefly","c":1.3,"t":false,"a0":2021,"a1":null},{"m":"1.0 Turbo","e":"fiat_gse_turbo","c":1,"t":true,"a0":2022,"a1":null}],"Toro":[{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2016,"a1":2021},{"m":"2.0 Diesel","e":"fiat_multijet","c":2,"t":false,"a0":2016,"a1":null},{"m":"1.3 Turbo","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2021,"a1":null},{"m":"2.4 Tigershark","e":"fiat_tigershark","c":2.4,"t":false,"a0":2018,"a1":2021}],"Argo":[{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2017,"a1":null},{"m":"1.3 Firefly","e":"fiat_firefly","c":1.3,"t":false,"a0":2017,"a1":null},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2017,"a1":2020}],"Cronos":[{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2021,"a1":null},{"m":"1.3 Firefly","e":"fiat_firefly","c":1.3,"t":false,"a0":2018,"a1":null},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2018,"a1":2020}],"Pulse":[{"m":"1.3 Firefly","e":"fiat_firefly","c":1.3,"t":false,"a0":2022,"a1":null},{"m":"1.0 Turbo","e":"fiat_gse_turbo","c":1,"t":true,"a0":2021,"a1":null},{"m":"1.3 Turbo (Abarth)","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2023,"a1":null}],"Fastback":[{"m":"1.0 Turbo","e":"fiat_gse_turbo","c":1,"t":true,"a0":2022,"a1":null},{"m":"1.3 Turbo","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2022,"a1":null}],"Punto":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2008,"a1":2017},{"m":"1.6 E.torQ","e":"fiat_etorq","c":1.6,"t":false,"a0":2012,"a1":2017},{"m":"1.8 8v","e":"fiat_18_8v","c":1.8,"t":false,"a0":2008,"a1":2012},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2010,"a1":2017}],"Idea":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2005,"a1":2016},{"m":"1.6 E.torQ","e":"fiat_etorq","c":1.6,"t":false,"a0":2012,"a1":2016},{"m":"1.8 8v","e":"fiat_18_8v","c":1.8,"t":false,"a0":2005,"a1":2012}],"Linea":[{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2011,"a1":2016},{"m":"1.4 T-Jet","e":"nao_mapeado","c":1.4,"t":true,"a0":2009,"a1":2014}],"Bravo":[{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2011,"a1":2016},{"m":"1.4 T-Jet","e":"nao_mapeado","c":1.4,"t":true,"a0":2010,"a1":2016}],"Doblò":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2010,"a1":2022},{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2010,"a1":2022}],"Fiorino":[{"m":"1.4 Fire","e":"fiat_fire","c":1.4,"t":false,"a0":2014,"a1":null}]},"Volkswagen":{"Gol":[{"m":"1.0 AP / 1.6 AP","e":"vw_ap","c":1,"t":false,"a0":1994,"a1":2008},{"m":"1.0 EA111","e":"vw_ea111","c":1,"t":false,"a0":2008,"a1":2016},{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":2008,"a1":2016},{"m":"1.0 MPI (EA211)","e":"vw_ea211","c":1,"t":false,"a0":2016,"a1":2023},{"m":"1.6 MSI (EA211)","e":"vw_ea211","c":1.6,"t":false,"a0":2016,"a1":2023}],"Voyage":[{"m":"1.0 EA111","e":"vw_ea111","c":1,"t":false,"a0":2008,"a1":2016},{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":2008,"a1":2016},{"m":"1.0 MPI (EA211)","e":"vw_ea211","c":1,"t":false,"a0":2016,"a1":2022},{"m":"1.6 MSI (EA211)","e":"vw_ea211","c":1.6,"t":false,"a0":2016,"a1":2022}],"Saveiro":[{"m":"1.6 AP","e":"vw_ap","c":1.6,"t":false,"a0":1994,"a1":2009},{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":2009,"a1":2016},{"m":"1.6 MSI (EA211)","e":"vw_ea211","c":1.6,"t":false,"a0":2016,"a1":null}],"Fox":[{"m":"1.0 EA111","e":"vw_ea111","c":1,"t":false,"a0":2003,"a1":2016},{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":2003,"a1":2016},{"m":"1.0 MPI (EA211)","e":"vw_ea211","c":1,"t":false,"a0":2013,"a1":2021},{"m":"1.6 MSI (EA211)","e":"vw_ea211","c":1.6,"t":false,"a0":2015,"a1":2021}],"Polo":[{"m":"1.6 EA111 (Polo antigo)","e":"vw_ea111","c":1.6,"t":false,"a0":2002,"a1":2014},{"m":"1.0 MPI","e":"vw_ea211","c":1,"t":false,"a0":2017,"a1":2022},{"m":"1.0 TSI","e":"vw_ea211","c":1,"t":true,"a0":2017,"a1":null},{"m":"1.6 MSI","e":"vw_ea211","c":1.6,"t":false,"a0":2017,"a1":2023},{"m":"1.4 TSI (GTS)","e":"vw_ea211","c":1.4,"t":true,"a0":2020,"a1":null}],"Virtus":[{"m":"1.0 TSI","e":"vw_ea211","c":1,"t":true,"a0":2018,"a1":null},{"m":"1.6 MSI","e":"vw_ea211","c":1.6,"t":false,"a0":2018,"a1":2023},{"m":"1.4 TSI (GTS)","e":"vw_ea211","c":1.4,"t":true,"a0":2020,"a1":null}],"Nivus":[{"m":"1.0 TSI","e":"vw_ea211","c":1,"t":true,"a0":2020,"a1":null}],"T-Cross":[{"m":"1.0 TSI","e":"vw_ea211","c":1,"t":true,"a0":2019,"a1":null},{"m":"1.4 TSI","e":"vw_ea211","c":1.4,"t":true,"a0":2019,"a1":null}],"Up!":[{"m":"1.0 MPI","e":"vw_ea211","c":1,"t":false,"a0":2014,"a1":2021},{"m":"1.0 TSI","e":"vw_ea211","c":1,"t":true,"a0":2015,"a1":2021}],"Golf":[{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":1999,"a1":2013},{"m":"1.0 TSI / 1.4 TSI","e":"vw_ea211","c":1,"t":true,"a0":2014,"a1":2019},{"m":"2.0 TSI (GTI / R)","e":"vw_ea888","c":2,"t":true,"a0":2010,"a1":null}],"Jetta":[{"m":"2.5 5 cilindros","e":"vw_25_5cil","c":2.5,"t":false,"a0":2007,"a1":2011},{"m":"1.4 TSI","e":"vw_ea211","c":1.4,"t":true,"a0":2015,"a1":null},{"m":"2.0 TSI (GLI)","e":"vw_ea888","c":2,"t":true,"a0":2012,"a1":null}],"Tiguan":[{"m":"1.4 TSI","e":"vw_ea211","c":1.4,"t":true,"a0":2018,"a1":null},{"m":"2.0 TSI","e":"vw_ea888","c":2,"t":true,"a0":2009,"a1":null}],"Taos":[{"m":"1.4 TSI","e":"vw_ea211","c":1.4,"t":true,"a0":2021,"a1":null}],"Amarok":[{"m":"2.0 TDI","e":"vw_20_tdi","c":2,"t":true,"a0":2010,"a1":2022},{"m":"3.0 V6 TDI","e":"vw_30_v6_tdi","c":3,"t":true,"a0":2018,"a1":null}],"Santana":[{"m":"1.8 AP / 2.0 AP","e":"vw_ap","c":1.8,"t":false,"a0":1984,"a1":2006}],"Parati":[{"m":"1.6 AP / 1.8 AP","e":"vw_ap","c":1.6,"t":false,"a0":1995,"a1":2005},{"m":"1.6 EA111","e":"vw_ea111","c":1.6,"t":false,"a0":2005,"a1":2012}],"Kombi":[{"m":"1.4 EA111 (flex)","e":"vw_ea111","c":1.4,"t":false,"a0":2006,"a1":2014}]},"Chevrolet":{"Onix":[{"m":"1.0 SPE/4 8v","e":"gm_8v","c":1,"t":false,"a0":2012,"a1":2019},{"m":"1.4 SPE/4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2012,"a1":2019},{"m":"1.0 Aspirado (novo)","e":"gm_turbo_10_12","c":1,"t":false,"a0":2020,"a1":null},{"m":"1.0 Turbo","e":"gm_turbo_10_12","c":1,"t":true,"a0":2020,"a1":null}],"Prisma":[{"m":"1.0 8v","e":"gm_8v","c":1,"t":false,"a0":2006,"a1":2019},{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2006,"a1":2019}],"Cobalt":[{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2011,"a1":2020},{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":2011,"a1":2020}],"Celta":[{"m":"1.0 8v","e":"gm_8v","c":1,"t":false,"a0":2000,"a1":2016},{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2006,"a1":2016}],"Corsa":[{"m":"1.0 8v","e":"gm_8v","c":1,"t":false,"a0":1994,"a1":2012},{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":1995,"a1":2012},{"m":"1.6 8v","e":"gm_8v","c":1.6,"t":false,"a0":1994,"a1":2012},{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":2002,"a1":2012}],"Classic":[{"m":"1.0 8v","e":"gm_8v","c":1,"t":false,"a0":2002,"a1":2016},{"m":"1.6 8v","e":"gm_8v","c":1.6,"t":false,"a0":2002,"a1":2010}],"Agile":[{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2009,"a1":2014}],"Spin":[{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":2012,"a1":2024}],"Montana":[{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2010,"a1":2022},{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":2003,"a1":2022},{"m":"1.2 Turbo (nova)","e":"gm_turbo_10_12","c":1.2,"t":true,"a0":2023,"a1":null}],"Meriva":[{"m":"1.4 8v","e":"gm_8v","c":1.4,"t":false,"a0":2002,"a1":2012},{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":2002,"a1":2012}],"Tracker":[{"m":"1.4 Turbo","e":"gm_14_turbo","c":1.4,"t":true,"a0":2014,"a1":2019},{"m":"1.0 Turbo","e":"gm_turbo_10_12","c":1,"t":true,"a0":2020,"a1":null},{"m":"1.2 Turbo","e":"gm_turbo_10_12","c":1.2,"t":true,"a0":2021,"a1":null}],"Cruze":[{"m":"1.8 Ecotec","e":"gm_ecotec_18","c":1.8,"t":false,"a0":2011,"a1":2016},{"m":"1.4 Turbo","e":"gm_14_turbo","c":1.4,"t":true,"a0":2016,"a1":null}],"Equinox":[{"m":"1.5 Turbo","e":"gm_15_turbo","c":1.5,"t":true,"a0":2017,"a1":null},{"m":"2.0 Turbo","e":"nao_mapeado","c":2,"t":true,"a0":2018,"a1":null}],"S10":[{"m":"2.4 Flex","e":"nao_mapeado","c":2.4,"t":false,"a0":2012,"a1":2021},{"m":"2.8 Diesel","e":"nao_mapeado","c":2.8,"t":false,"a0":2012,"a1":null}],"Trailblazer":[{"m":"2.8 Diesel","e":"nao_mapeado","c":2.8,"t":false,"a0":2012,"a1":null},{"m":"3.6 V6","e":"gm_v6_36","c":3.6,"t":false,"a0":2012,"a1":2016}],"Omega":[{"m":"3.6 V6","e":"gm_v6_36","c":3.6,"t":false,"a0":2005,"a1":2011}],"Captiva":[{"m":"3.6 V6","e":"gm_v6_36","c":3.6,"t":false,"a0":2008,"a1":2017},{"m":"2.4 Ecotec","e":"nao_mapeado","c":2.4,"t":false,"a0":2008,"a1":2017}],"Vectra":[{"m":"2.0 8v","e":"gm_8v","c":2,"t":false,"a0":1996,"a1":2011},{"m":"2.4 16v","e":"nao_mapeado","c":2.4,"t":false,"a0":2006,"a1":2011}],"Astra":[{"m":"1.8 8v","e":"gm_8v","c":1.8,"t":false,"a0":1998,"a1":2011},{"m":"2.0 8v","e":"gm_8v","c":2,"t":false,"a0":1998,"a1":2011}],"Zafira":[{"m":"2.0 8v","e":"gm_8v","c":2,"t":false,"a0":2001,"a1":2012}],"Kadett":[{"m":"1.8 / 2.0","e":"gm_8v","c":1.8,"t":false,"a0":1989,"a1":1998}],"Monza":[{"m":"1.8 / 2.0","e":"gm_8v","c":1.8,"t":false,"a0":1982,"a1":1996}]},"Ford":{"Ka":[{"m":"1.0 Zetec Rocam","e":"ford_rocam","c":1,"t":false,"a0":1997,"a1":2014},{"m":"1.6 Zetec Rocam","e":"ford_rocam","c":1.6,"t":false,"a0":2008,"a1":2014},{"m":"1.0 Ti-VCT (Dragon 3cil)","e":"ford_dragon_10","c":1,"t":false,"a0":2014,"a1":2021},{"m":"1.5 Ti-VCT (Sigma 4cil)","e":"ford_sigma","c":1.5,"t":false,"a0":2014,"a1":2018},{"m":"1.5 Ti-VCT (Dragon 3cil)","e":"ford_dragon_15","c":1.5,"t":false,"a0":2018,"a1":2021}],"Ka Sedan":[{"m":"1.0 Ti-VCT (Dragon 3cil)","e":"ford_dragon_10","c":1,"t":false,"a0":2014,"a1":2021},{"m":"1.5 Ti-VCT (Sigma 4cil)","e":"ford_sigma","c":1.5,"t":false,"a0":2014,"a1":2018},{"m":"1.5 Ti-VCT (Dragon 3cil)","e":"ford_dragon_15","c":1.5,"t":false,"a0":2018,"a1":2021}],"Fiesta":[{"m":"1.0 Zetec Rocam","e":"ford_rocam","c":1,"t":false,"a0":1996,"a1":2014},{"m":"1.6 Zetec Rocam","e":"ford_rocam","c":1.6,"t":false,"a0":2003,"a1":2014},{"m":"1.5 Ti-VCT (Sigma)","e":"ford_sigma","c":1.5,"t":false,"a0":2014,"a1":2019},{"m":"1.6 Ti-VCT (Sigma)","e":"ford_sigma","c":1.6,"t":false,"a0":2013,"a1":2019}],"EcoSport":[{"m":"1.0 Zetec Rocam","e":"ford_rocam","c":1,"t":false,"a0":2003,"a1":2012},{"m":"1.6 Zetec Rocam","e":"ford_rocam","c":1.6,"t":false,"a0":2003,"a1":2012},{"m":"1.6 Ti-VCT (Sigma)","e":"ford_sigma","c":1.6,"t":false,"a0":2012,"a1":2017},{"m":"2.0 Duratec","e":"ford_duratec","c":2,"t":false,"a0":2012,"a1":2021},{"m":"1.5 Ti-VCT (Dragon 3cil)","e":"ford_dragon_15","c":1.5,"t":false,"a0":2017,"a1":2021}],"Focus":[{"m":"1.6 Zetec Rocam","e":"ford_rocam","c":1.6,"t":false,"a0":2000,"a1":2009},{"m":"1.6 Ti-VCT (Sigma)","e":"ford_sigma","c":1.6,"t":false,"a0":2013,"a1":2019},{"m":"2.0 Duratec","e":"ford_duratec","c":2,"t":false,"a0":2009,"a1":2019}],"Fusion":[{"m":"2.0 EcoBoost","e":"ford_duratec","c":2,"t":true,"a0":2013,"a1":2020},{"m":"2.5 Duratec","e":"ford_duratec","c":2.5,"t":false,"a0":2006,"a1":2020},{"m":"3.5 V6","e":"ford_v6_v8","c":3.5,"t":false,"a0":2010,"a1":2016}],"Ranger":[{"m":"2.2 Diesel","e":"nao_mapeado","c":2.2,"t":false,"a0":2012,"a1":2022},{"m":"3.2 Diesel","e":"nao_mapeado","c":3.2,"t":false,"a0":2012,"a1":2022},{"m":"2.5 Flex","e":"nao_mapeado","c":2.5,"t":false,"a0":2012,"a1":2016},{"m":"3.0 V6 Diesel (Raptor)","e":"ford_v6_v8","c":3,"t":false,"a0":2023,"a1":null}],"Mustang":[{"m":"5.0 V8 Coyote","e":"ford_v6_v8","c":5,"t":false,"a0":2018,"a1":null},{"m":"2.3 EcoBoost","e":"ford_duratec","c":2.3,"t":true,"a0":2018,"a1":2020}],"Maverick":[{"m":"2.0 EcoBoost","e":"ford_duratec","c":2,"t":true,"a0":2022,"a1":null}],"Bronco Sport":[{"m":"2.0 EcoBoost","e":"ford_duratec","c":2,"t":true,"a0":2021,"a1":null}],"Escort":[{"m":"1.6 / 1.8 Zetec","e":"nao_mapeado","c":1.6,"t":false,"a0":1993,"a1":2002}],"Courier":[{"m":"1.6 Zetec Rocam","e":"ford_rocam","c":1.6,"t":false,"a0":1998,"a1":2013}]},"Honda":{"Fit":[{"m":"1.4 i-DSI","e":"honda_geral","c":1.4,"t":false,"a0":2003,"a1":2008},{"m":"1.5 i-VTEC","e":"honda_geral","c":1.5,"t":false,"a0":2003,"a1":2021}],"City":[{"m":"1.5 i-VTEC","e":"honda_geral","c":1.5,"t":false,"a0":2009,"a1":null}],"Civic":[{"m":"1.7","e":"honda_geral","c":1.7,"t":false,"a0":2001,"a1":2006},{"m":"1.8 i-VTEC","e":"honda_geral","c":1.8,"t":false,"a0":2006,"a1":2016},{"m":"2.0 i-VTEC","e":"honda_geral","c":2,"t":false,"a0":2012,"a1":2021},{"m":"1.5 Turbo","e":"honda_geral","c":1.5,"t":true,"a0":2016,"a1":null}],"HR-V":[{"m":"1.8 i-VTEC","e":"honda_geral","c":1.8,"t":false,"a0":2015,"a1":2022},{"m":"1.5 Turbo","e":"honda_geral","c":1.5,"t":true,"a0":2022,"a1":null}],"WR-V":[{"m":"1.5 i-VTEC","e":"honda_geral","c":1.5,"t":false,"a0":2017,"a1":2023}],"CR-V":[{"m":"2.0 i-VTEC","e":"honda_geral","c":2,"t":false,"a0":2007,"a1":2017},{"m":"1.5 Turbo","e":"honda_geral","c":1.5,"t":true,"a0":2017,"a1":null}],"Accord":[{"m":"2.0 / 2.4","e":"honda_geral","c":2,"t":false,"a0":1998,"a1":null},{"m":"3.0 V6 / 3.5 V6","e":"honda_v6","c":3,"t":false,"a0":1998,"a1":2016}]},"Toyota":{"Corolla":[{"m":"1.6 / 1.8 (até 2001)","e":"nao_mapeado","c":1.6,"t":false,"a0":1998,"a1":2001},{"m":"1.8 (2ZR / 3ZZ)","e":"toyota_geral","c":1.8,"t":false,"a0":2002,"a1":2019},{"m":"2.0 Dynamic Force","e":"toyota_geral","c":2,"t":false,"a0":2019,"a1":null},{"m":"1.8 Hybrid","e":"toyota_geral","c":1.8,"t":false,"a0":2019,"a1":null}],"Corolla Cross":[{"m":"2.0","e":"toyota_geral","c":2,"t":false,"a0":2021,"a1":null},{"m":"1.8 Hybrid","e":"toyota_geral","c":1.8,"t":false,"a0":2021,"a1":null}],"Etios":[{"m":"1.3","e":"toyota_geral","c":1.3,"t":false,"a0":2012,"a1":2021},{"m":"1.5","e":"toyota_geral","c":1.5,"t":false,"a0":2012,"a1":2021}],"Yaris":[{"m":"1.3","e":"toyota_geral","c":1.3,"t":false,"a0":2018,"a1":2023},{"m":"1.5","e":"toyota_geral","c":1.5,"t":false,"a0":2018,"a1":2023}],"Hilux":[{"m":"2.7 Flex","e":"toyota_geral","c":2.7,"t":false,"a0":2005,"a1":null},{"m":"2.8 Diesel","e":"toyota_geral","c":2.8,"t":false,"a0":2016,"a1":null},{"m":"3.0 Diesel","e":"toyota_geral","c":3,"t":false,"a0":2005,"a1":2015},{"m":"4.0 V6","e":"toyota_geral","c":4,"t":false,"a0":2005,"a1":2015}],"SW4":[{"m":"2.8 Diesel","e":"toyota_geral","c":2.8,"t":false,"a0":2016,"a1":null},{"m":"3.0 Diesel","e":"toyota_geral","c":3,"t":false,"a0":2005,"a1":2015}],"RAV4":[{"m":"2.5 Hybrid","e":"toyota_geral","c":2.5,"t":false,"a0":2019,"a1":null}]},"Hyundai":{"HB20":[{"m":"1.0 Kappa","e":"hyundai_kappa","c":1,"t":false,"a0":2012,"a1":null},{"m":"1.0 TGDi Turbo","e":"hyundai_kappa","c":1,"t":true,"a0":2019,"a1":null},{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2012,"a1":2022}],"HB20S":[{"m":"1.0 Kappa","e":"hyundai_kappa","c":1,"t":false,"a0":2013,"a1":null},{"m":"1.0 TGDi Turbo","e":"hyundai_kappa","c":1,"t":true,"a0":2019,"a1":null},{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2013,"a1":2022}],"Creta":[{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2017,"a1":2022},{"m":"2.0 Nu","e":"hyundai_nu_smartstream","c":2,"t":false,"a0":2017,"a1":null},{"m":"1.0 TGDi Turbo","e":"hyundai_kappa","c":1,"t":true,"a0":2022,"a1":null}],"i30":[{"m":"2.0 (1ª geração)","e":"hyundai_beta_20_antigo","c":2,"t":false,"a0":2009,"a1":2012},{"m":"1.8","e":"hyundai_nu_smartstream","c":1.8,"t":false,"a0":2012,"a1":2016}],"Tucson":[{"m":"2.0 (1ª geração)","e":"hyundai_beta_20_antigo","c":2,"t":false,"a0":2005,"a1":2015},{"m":"1.6 Turbo (New Tucson)","e":"hyundai_nu_smartstream","c":1.6,"t":true,"a0":2016,"a1":null}],"IX35":[{"m":"2.0","e":"hyundai_nu_smartstream","c":2,"t":false,"a0":2010,"a1":2021}]},"Kia":{"Picanto":[{"m":"1.0 Kappa","e":"hyundai_kappa","c":1,"t":false,"a0":2011,"a1":null}],"Rio":[{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2011,"a1":2017}],"Cerato":[{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2009,"a1":null},{"m":"2.0 Nu","e":"hyundai_nu_smartstream","c":2,"t":false,"a0":2009,"a1":null}],"Sportage":[{"m":"2.0 Nu","e":"hyundai_nu_smartstream","c":2,"t":false,"a0":2010,"a1":2021},{"m":"1.6 Turbo (nova geração)","e":"kia_16_turbo","c":1.6,"t":true,"a0":2022,"a1":null}],"Soul":[{"m":"1.6 Gamma","e":"hyundai_gamma","c":1.6,"t":false,"a0":2010,"a1":2019}],"Sorento":[{"m":"2.4","e":"hyundai_nu_smartstream","c":2.4,"t":false,"a0":2010,"a1":null},{"m":"3.5 V6","e":"nao_mapeado","c":3.5,"t":false,"a0":2010,"a1":null}]},"Renault":{"Kwid":[{"m":"1.0 SCe","e":"renault_sce","c":1,"t":false,"a0":2017,"a1":null}],"Sandero":[{"m":"1.0 16v (D4D)","e":"renault_d4d","c":1,"t":false,"a0":2007,"a1":2016},{"m":"1.6 8v (K7M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":2007,"a1":2016},{"m":"1.0 SCe","e":"renault_sce","c":1,"t":false,"a0":2016,"a1":null},{"m":"1.6 SCe","e":"renault_sce","c":1.6,"t":false,"a0":2016,"a1":null},{"m":"2.0 (RS)","e":"renault_f4r","c":2,"t":false,"a0":2015,"a1":2020}],"Logan":[{"m":"1.0 16v (D4D)","e":"renault_d4d","c":1,"t":false,"a0":2007,"a1":2016},{"m":"1.6 8v (K7M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":2007,"a1":2016},{"m":"1.0 SCe","e":"renault_sce","c":1,"t":false,"a0":2016,"a1":null},{"m":"1.6 SCe","e":"renault_sce","c":1.6,"t":false,"a0":2016,"a1":null}],"Duster":[{"m":"1.6 16v (K4M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":2011,"a1":2016},{"m":"2.0 16v (F4R)","e":"renault_f4r","c":2,"t":false,"a0":2011,"a1":2020},{"m":"1.6 SCe","e":"renault_sce","c":1.6,"t":false,"a0":2016,"a1":2021},{"m":"1.3 TCe Turbo","e":"renault_tce","c":1.3,"t":true,"a0":2021,"a1":null}],"Oroch":[{"m":"1.6 SCe","e":"renault_sce","c":1.6,"t":false,"a0":2016,"a1":2022},{"m":"2.0 16v (F4R)","e":"renault_f4r","c":2,"t":false,"a0":2015,"a1":2020},{"m":"1.3 TCe Turbo","e":"renault_tce","c":1.3,"t":true,"a0":2022,"a1":null}],"Captur":[{"m":"1.6 SCe","e":"renault_sce","c":1.6,"t":false,"a0":2017,"a1":2021},{"m":"2.0 16v (F4R)","e":"renault_f4r","c":2,"t":false,"a0":2017,"a1":2020},{"m":"1.3 TCe Turbo","e":"renault_tce","c":1.3,"t":true,"a0":2021,"a1":null}],"Clio":[{"m":"1.0 16v (D4D)","e":"renault_d4d","c":1,"t":false,"a0":1999,"a1":2016},{"m":"1.6 8v (K7M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":1999,"a1":2016}],"Fluence":[{"m":"1.6 16v (K4M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":2011,"a1":2018},{"m":"2.0 (M4R)","e":"renault_m4r","c":2,"t":false,"a0":2011,"a1":2018}],"Megane":[{"m":"1.6 16v (K4M)","e":"renault_k7m_k4m","c":1.6,"t":false,"a0":1998,"a1":2012},{"m":"2.0 16v (F4R)","e":"renault_f4r","c":2,"t":false,"a0":1998,"a1":2012}],"Master":[{"m":"2.3 Diesel (M9T)","e":"nao_mapeado","c":2.3,"t":false,"a0":2013,"a1":null}]},"Nissan":{"March":[{"m":"1.0 16v (origem Renault)","e":"nissan_march_10_16v","c":1,"t":false,"a0":2011,"a1":2016},{"m":"1.0 3cil","e":"nissan_geral","c":1,"t":false,"a0":2017,"a1":2022},{"m":"1.6 16v","e":"nissan_geral","c":1.6,"t":false,"a0":2011,"a1":2022}],"Versa":[{"m":"1.0 3cil","e":"nissan_geral","c":1,"t":false,"a0":2020,"a1":null},{"m":"1.6 16v","e":"nissan_geral","c":1.6,"t":false,"a0":2011,"a1":null}],"Kicks":[{"m":"1.6 16v","e":"nissan_geral","c":1.6,"t":false,"a0":2016,"a1":null},{"m":"1.0 Turbo","e":"nissan_geral","c":1,"t":true,"a0":2025,"a1":null}],"Sentra":[{"m":"2.0 16v","e":"nissan_geral","c":2,"t":false,"a0":2007,"a1":null}],"Frontier":[{"m":"2.3 Diesel","e":"nissan_geral","c":2.3,"t":false,"a0":2017,"a1":null},{"m":"2.5 Diesel","e":"nissan_geral","c":2.5,"t":false,"a0":2008,"a1":2016}],"Livina":[{"m":"1.6 16v","e":"nissan_geral","c":1.6,"t":false,"a0":2009,"a1":2014},{"m":"1.8 16v","e":"nissan_geral","c":1.8,"t":false,"a0":2009,"a1":2014}],"Tiida":[{"m":"1.8 16v","e":"nissan_geral","c":1.8,"t":false,"a0":2007,"a1":2013}]},"Peugeot":{"206":[{"m":"1.0 16v","e":"psa_tu_ec5","c":1,"t":false,"a0":1999,"a1":2010},{"m":"1.4 8v","e":"psa_tu_ec5","c":1.4,"t":false,"a0":1999,"a1":2010},{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":1999,"a1":2010}],"207":[{"m":"1.4 8v","e":"psa_tu_ec5","c":1.4,"t":false,"a0":2008,"a1":2015},{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2008,"a1":2015}],"208":[{"m":"1.5 8v","e":"psa_tu_ec5","c":1.5,"t":false,"a0":2013,"a1":2019},{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2013,"a1":2020},{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2022,"a1":null},{"m":"1.0 Turbo (GSE)","e":"fiat_gse_turbo","c":1,"t":true,"a0":2023,"a1":null}],"307":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2002,"a1":2012},{"m":"2.0 16v","e":"psa_tu_ec5","c":2,"t":false,"a0":2002,"a1":2012}],"308":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2012,"a1":2018},{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2012,"a1":2018}],"408":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2011,"a1":2019},{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2011,"a1":2019},{"m":"2.0 16v","e":"psa_tu_ec5","c":2,"t":false,"a0":2011,"a1":2019}],"2008":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2015,"a1":2022},{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2020,"a1":2022},{"m":"1.0 Turbo (GSE)","e":"fiat_gse_turbo","c":1,"t":true,"a0":2023,"a1":null}],"3008":[{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2018,"a1":2022}],"Hoggar":[{"m":"1.4 8v / 1.6 16v","e":"psa_tu_ec5","c":1.4,"t":false,"a0":2010,"a1":2014}],"Partner":[{"m":"1.4 Fire (Rapid)","e":"fiat_fire","c":1.4,"t":false,"a0":2022,"a1":null}]},"Citroën":{"C3":[{"m":"1.4 8v","e":"psa_tu_ec5","c":1.4,"t":false,"a0":2003,"a1":2021},{"m":"1.5 8v","e":"psa_tu_ec5","c":1.5,"t":false,"a0":2013,"a1":2021},{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2003,"a1":2021},{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2022,"a1":null},{"m":"1.0 Turbo (GSE)","e":"fiat_gse_turbo","c":1,"t":true,"a0":2023,"a1":null}],"C3 Aircross":[{"m":"1.0 Firefly","e":"fiat_firefly","c":1,"t":false,"a0":2023,"a1":null},{"m":"1.0 Turbo (GSE)","e":"fiat_gse_turbo","c":1,"t":true,"a0":2023,"a1":null}],"C4 Cactus":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2018,"a1":2023},{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2018,"a1":2023}],"C4 Lounge":[{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2013,"a1":2021},{"m":"2.0 16v","e":"psa_tu_ec5","c":2,"t":false,"a0":2013,"a1":2021}],"Aircross":[{"m":"1.5 8v / 1.6 16v","e":"psa_tu_ec5","c":1.5,"t":false,"a0":2010,"a1":2017}],"C4 Picasso":[{"m":"1.6 THP","e":"psa_thp","c":1.6,"t":true,"a0":2014,"a1":2018}],"Xsara Picasso":[{"m":"1.6 16v / 2.0 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2001,"a1":2012}],"Berlingo":[{"m":"1.6 16v","e":"psa_tu_ec5","c":1.6,"t":false,"a0":2000,"a1":2015}]},"Jeep":{"Renegade":[{"m":"1.8 E.torQ","e":"fiat_etorq","c":1.8,"t":false,"a0":2015,"a1":2021},{"m":"2.0 Diesel","e":"fiat_multijet","c":2,"t":false,"a0":2015,"a1":2021},{"m":"1.3 Turbo (GSE)","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2022,"a1":null}],"Compass":[{"m":"2.0 Flex (Tigershark)","e":"jeep_tigershark","c":2,"t":false,"a0":2017,"a1":2021},{"m":"2.0 Diesel","e":"fiat_multijet","c":2,"t":false,"a0":2017,"a1":null},{"m":"1.3 Turbo (GSE)","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2022,"a1":null}],"Commander":[{"m":"1.3 Turbo (GSE)","e":"fiat_gse_turbo","c":1.3,"t":true,"a0":2021,"a1":null},{"m":"2.0 Diesel","e":"fiat_multijet","c":2,"t":false,"a0":2021,"a1":null}],"Grand Cherokee":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2011,"a1":null},{"m":"3.0 V6 Diesel","e":"nao_mapeado","c":3,"t":false,"a0":2011,"a1":2020}],"Wrangler":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2012,"a1":null},{"m":"2.0 Turbo","e":"jeep_tigershark","c":2,"t":true,"a0":2018,"a1":null}]},"Mitsubishi":{"Lancer":[{"m":"2.0 MIVEC (4B1)","e":"mitsubishi_4b1","c":2,"t":false,"a0":2011,"a1":2017}],"ASX":[{"m":"2.0 MIVEC (4B1)","e":"mitsubishi_4b1","c":2,"t":false,"a0":2011,"a1":2021}],"Outlander":[{"m":"2.0 MIVEC (4B1)","e":"mitsubishi_4b1","c":2,"t":false,"a0":2013,"a1":null},{"m":"3.0 V6","e":"mitsubishi_4g_v6","c":3,"t":false,"a0":2007,"a1":2019}],"Eclipse Cross":[{"m":"1.5 Turbo","e":"nao_mapeado","c":1.5,"t":true,"a0":2018,"a1":null}],"Pajero TR4":[{"m":"2.0 16v (4G63)","e":"mitsubishi_4g_v6","c":2,"t":false,"a0":2002,"a1":2015}],"Pajero Sport":[{"m":"2.4 Diesel (4N15)","e":"mitsubishi_diesel","c":2.4,"t":false,"a0":2017,"a1":null},{"m":"2.5 Diesel (4D56)","e":"mitsubishi_diesel","c":2.5,"t":false,"a0":2008,"a1":2016},{"m":"3.5 V6","e":"mitsubishi_4g_v6","c":3.5,"t":false,"a0":2000,"a1":2011}],"Pajero Full":[{"m":"3.2 Diesel","e":"mitsubishi_diesel","c":3.2,"t":false,"a0":2003,"a1":2021},{"m":"3.8 V6","e":"mitsubishi_4g_v6","c":3.8,"t":false,"a0":2003,"a1":2015}],"L200 Triton":[{"m":"2.4 Diesel (4N15)","e":"mitsubishi_diesel","c":2.4,"t":false,"a0":2017,"a1":null},{"m":"3.2 Diesel","e":"mitsubishi_diesel","c":3.2,"t":false,"a0":2008,"a1":2016},{"m":"3.5 V6 Flex","e":"mitsubishi_4g_v6","c":3.5,"t":false,"a0":2010,"a1":2016}]},"BMW":{"Serie 1":[{"m":"1.6 / 2.0 Turbo","e":"bmw_geral","c":1.6,"t":true,"a0":2011,"a1":null}],"Serie 3":[{"m":"1.6 / 2.0 / 3.0 Turbo","e":"bmw_geral","c":1.6,"t":true,"a0":2005,"a1":null}],"Serie 5":[{"m":"2.0 / 3.0 Turbo","e":"bmw_geral","c":2,"t":true,"a0":2005,"a1":null}],"X1":[{"m":"1.5 / 2.0 Turbo","e":"bmw_geral","c":1.5,"t":true,"a0":2010,"a1":null}],"X3":[{"m":"2.0 / 3.0 Turbo","e":"bmw_geral","c":2,"t":true,"a0":2004,"a1":null}],"X5":[{"m":"3.0 / 4.4 Turbo","e":"bmw_geral","c":3,"t":true,"a0":2000,"a1":null}]},"Mercedes-Benz":{"Classe A":[{"m":"1.3 / 1.6 / 2.0 Turbo","e":"mercedes_geral","c":1.3,"t":true,"a0":2013,"a1":null}],"Classe C":[{"m":"1.6 / 2.0 / 3.0 Turbo","e":"mercedes_geral","c":1.6,"t":true,"a0":2000,"a1":null}],"Classe E":[{"m":"2.0 / 3.0 Turbo","e":"mercedes_geral","c":2,"t":true,"a0":2000,"a1":null}],"GLA":[{"m":"1.6 / 2.0 Turbo","e":"mercedes_geral","c":1.6,"t":true,"a0":2014,"a1":null}],"GLC":[{"m":"2.0 Turbo","e":"mercedes_geral","c":2,"t":true,"a0":2016,"a1":null}],"Sprinter":[{"m":"2.1 / 2.2 Diesel","e":"nao_mapeado","c":2.1,"t":false,"a0":1997,"a1":null}]},"Caoa Chery":{"Tiggo 2":[{"m":"1.5 aspirado","e":"chery_15_asp","c":1.5,"t":false,"a0":2018,"a1":2023}],"Tiggo 3X":[{"m":"1.5 aspirado","e":"chery_15_asp","c":1.5,"t":false,"a0":2018,"a1":2022}],"Tiggo 5X":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2019,"a1":null}],"Tiggo 7":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2019,"a1":2021},{"m":"1.6 Turbo GDI (Pro)","e":"chery_16_turbo","c":1.6,"t":true,"a0":2021,"a1":null}],"Tiggo 8":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2020,"a1":2021},{"m":"1.6 Turbo GDI","e":"chery_16_turbo","c":1.6,"t":true,"a0":2020,"a1":null}],"Arrizo 5":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2021,"a1":null}],"Arrizo 6":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2021,"a1":null}]},"RAM":{"1500":[{"m":"5.7 V8 Hemi","e":"ram_hemi_57","c":5.7,"t":false,"a0":2014,"a1":null},{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2019,"a1":null}],"2500":[{"m":"6.7 Cummins","e":"ram_cummins_67","c":6.7,"t":true,"a0":2013,"a1":null}],"3500":[{"m":"6.7 Cummins","e":"ram_cummins_67","c":6.7,"t":true,"a0":2013,"a1":null}],"Rampage":[{"m":"2.0 Turbo (Hurricane)","e":"ram_hurricane_20","c":2,"t":true,"a0":2023,"a1":null},{"m":"2.2 Turbodiesel","e":"ram_22_diesel","c":2.2,"t":true,"a0":2023,"a1":null}]},"Audi":{"A1":[{"m":"1.4 TFSI","e":"vw_ea211","c":1.4,"t":true,"a0":2011,"a1":2018}],"A3":[{"m":"1.4 TFSI","e":"vw_ea211","c":1.4,"t":true,"a0":2013,"a1":null},{"m":"1.8 TFSI","e":"vw_ea888","c":1.8,"t":true,"a0":2007,"a1":2018},{"m":"2.0 TFSI","e":"vw_ea888","c":2,"t":true,"a0":2007,"a1":null},{"m":"1.6 (linha antiga)","e":"vw_ea111","c":1.6,"t":false,"a0":1999,"a1":2013}],"A4":[{"m":"2.0 TFSI","e":"vw_ea888","c":2,"t":true,"a0":2008,"a1":null}],"A5":[{"m":"2.0 TFSI","e":"vw_ea888","c":2,"t":true,"a0":2009,"a1":null}],"Q3":[{"m":"1.4 TFSI","e":"vw_ea211","c":1.4,"t":true,"a0":2015,"a1":null},{"m":"2.0 TFSI","e":"vw_ea888","c":2,"t":true,"a0":2012,"a1":null}],"Q5":[{"m":"2.0 TFSI","e":"vw_ea888","c":2,"t":true,"a0":2009,"a1":null},{"m":"3.0 V6 TFSI","e":"vw_30_v6_tfsi","c":3,"t":true,"a0":2010,"a1":null}],"Q7":[{"m":"3.0 V6 TFSI","e":"vw_30_v6_tfsi","c":3,"t":true,"a0":2011,"a1":null}]},"MINI":{"Cooper":[{"m":"1.5 / 2.0 Turbo","e":"bmw_geral","c":1.5,"t":true,"a0":2014,"a1":null},{"m":"1.6 Turbo (linha anterior)","e":"psa_thp","c":1.6,"t":true,"a0":2007,"a1":2014}],"Countryman":[{"m":"1.5 / 2.0 Turbo","e":"bmw_geral","c":1.5,"t":true,"a0":2011,"a1":null}],"Clubman":[{"m":"1.5 / 2.0 Turbo","e":"bmw_geral","c":1.5,"t":true,"a0":2015,"a1":null}]},"Lexus":{"ES":[{"m":"2.5 Hybrid","e":"toyota_geral","c":2.5,"t":false,"a0":2013,"a1":null},{"m":"3.5 V6","e":"toyota_geral","c":3.5,"t":false,"a0":2007,"a1":null}],"NX":[{"m":"2.0 Turbo","e":"toyota_geral","c":2,"t":true,"a0":2015,"a1":null},{"m":"2.5 Hybrid","e":"toyota_geral","c":2.5,"t":false,"a0":2015,"a1":null}],"RX":[{"m":"3.5 V6","e":"toyota_geral","c":3.5,"t":false,"a0":2008,"a1":null},{"m":"2.5 Hybrid","e":"toyota_geral","c":2.5,"t":false,"a0":2016,"a1":null}],"UX":[{"m":"2.0 Hybrid","e":"toyota_geral","c":2,"t":false,"a0":2019,"a1":null}]},"Porsche":{"911":[{"m":"3.0 / 3.8 Turbo","e":"porsche_geral","c":3,"t":true,"a0":2012,"a1":null}],"Cayenne":[{"m":"3.0 V6","e":"porsche_geral","c":3,"t":true,"a0":2011,"a1":null},{"m":"4.0 V8","e":"porsche_geral","c":4,"t":true,"a0":2011,"a1":null}],"Macan":[{"m":"2.0 Turbo","e":"porsche_geral","c":2,"t":true,"a0":2014,"a1":null},{"m":"3.0 V6","e":"porsche_geral","c":3,"t":true,"a0":2014,"a1":null}],"Panamera":[{"m":"3.0 V6","e":"porsche_geral","c":3,"t":true,"a0":2010,"a1":null},{"m":"4.0 V8","e":"porsche_geral","c":4,"t":true,"a0":2010,"a1":null}],"Boxster":[{"m":"2.0 / 2.5 Turbo","e":"porsche_geral","c":2,"t":true,"a0":2016,"a1":null}],"Cayman":[{"m":"2.0 / 2.5 Turbo","e":"porsche_geral","c":2,"t":true,"a0":2016,"a1":null}]},"Jaguar":{"XE":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2015,"a1":null}],"XF":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2016,"a1":null},{"m":"3.0 V6","e":"jlr_v6_v8","c":3,"t":true,"a0":2010,"a1":null}],"F-Pace":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2016,"a1":null},{"m":"3.0 V6","e":"jlr_v6_v8","c":3,"t":true,"a0":2016,"a1":null}],"E-Pace":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2018,"a1":null}]},"Land Rover":{"Discovery":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2017,"a1":null},{"m":"3.0 V6","e":"jlr_v6_v8","c":3,"t":true,"a0":2010,"a1":null}],"Discovery Sport":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2015,"a1":null}],"Range Rover":[{"m":"3.0 V6","e":"jlr_v6_v8","c":3,"t":true,"a0":2013,"a1":null},{"m":"5.0 V8","e":"jlr_v6_v8","c":5,"t":true,"a0":2010,"a1":null}],"Range Rover Sport":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2018,"a1":null},{"m":"3.0 V6","e":"jlr_v6_v8","c":3,"t":true,"a0":2010,"a1":null}],"Range Rover Evoque":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2016,"a1":null},{"m":"2.0 (linha anterior)","e":"ford_duratec","c":2,"t":true,"a0":2012,"a1":2015}],"Defender":[{"m":"2.0 Ingenium","e":"jlr_ingenium","c":2,"t":true,"a0":2020,"a1":null},{"m":"3.0 Ingenium 6cil","e":"jlr_ingenium","c":3,"t":true,"a0":2020,"a1":null}]},"Volvo":{"XC40":[{"m":"1.5 / 2.0 Turbo (VEA)","e":"volvo_vea","c":1.5,"t":true,"a0":2018,"a1":null},{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2018,"a1":null}],"XC60":[{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2015,"a1":null},{"m":"2.0 5cil (linha anterior)","e":"volvo_5cil","c":2,"t":true,"a0":2009,"a1":2015}],"XC90":[{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2015,"a1":null}],"S60":[{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2015,"a1":null},{"m":"2.0 5cil (linha anterior)","e":"volvo_5cil","c":2,"t":true,"a0":2009,"a1":2015}],"S90":[{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2017,"a1":null}],"V40":[{"m":"2.0 Turbo (VEA)","e":"volvo_vea","c":2,"t":true,"a0":2015,"a1":2019},{"m":"1.6 (linha anterior)","e":"volvo_5cil","c":1.6,"t":true,"a0":2012,"a1":2015}],"C40":[{"m":"Elétrico","e":"volvo_vea","c":2,"t":true,"a0":2022,"a1":null}]},"Chrysler":{"300C":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2011,"a1":null},{"m":"5.7 V8 Hemi","e":"ram_hemi_57","c":5.7,"t":false,"a0":2005,"a1":null}],"Town & Country":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2011,"a1":2016}]},"Dodge":{"Journey":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2011,"a1":2020},{"m":"2.4 Tigershark","e":"fiat_tigershark","c":2.4,"t":false,"a0":2009,"a1":2020}],"Durango":[{"m":"3.6 V6 Pentastar","e":"jeep_pentastar","c":3.6,"t":false,"a0":2011,"a1":null},{"m":"5.7 V8 Hemi","e":"ram_hemi_57","c":5.7,"t":false,"a0":2011,"a1":null}],"Dakota":[{"m":"3.7 V6 / 4.7 V8","e":"nao_mapeado","c":3.7,"t":false,"a0":2000,"a1":2011}]},"Alfa Romeo":{"147":[{"m":"1.6 / 2.0 Twin Spark","e":"alfa_ts","c":1.6,"t":false,"a0":2000,"a1":2010}],"156":[{"m":"1.8 / 2.0 Twin Spark","e":"alfa_ts","c":1.8,"t":false,"a0":1997,"a1":2007}]},"Jetour":{"T2":[{"m":"1.5 Turbo","e":"chery_15_turbo","c":1.5,"t":true,"a0":2024,"a1":null},{"m":"2.0 Turbo","e":"chery_16_turbo","c":2,"t":true,"a0":2024,"a1":null}]},"Subaru":{"Forester":[{"m":"2.0 FB","e":"subaru_fb","c":2,"t":false,"a0":2011,"a1":null},{"m":"2.5 FB","e":"subaru_fb","c":2.5,"t":false,"a0":2011,"a1":null},{"m":"2.0 EJ (linha antiga)","e":"subaru_ej","c":2,"t":false,"a0":1998,"a1":2010}],"XV":[{"m":"2.0 FB","e":"subaru_fb","c":2,"t":false,"a0":2012,"a1":null}],"Impreza":[{"m":"2.0 FB","e":"subaru_fb","c":2,"t":false,"a0":2012,"a1":null},{"m":"2.0 EJ (linha antiga)","e":"subaru_ej","c":2,"t":false,"a0":1993,"a1":2011}],"Outback":[{"m":"2.5 FB","e":"subaru_fb","c":2.5,"t":false,"a0":2010,"a1":null},{"m":"3.6 6cil","e":"subaru_fb","c":3.6,"t":false,"a0":2010,"a1":2019}],"WRX":[{"m":"2.0 / 2.4 FA Turbo","e":"subaru_fb","c":2,"t":true,"a0":2014,"a1":null},{"m":"2.0 / 2.5 EJ Turbo","e":"subaru_ej","c":2.5,"t":true,"a0":1994,"a1":2014}]},"Suzuki":{"Jimny":[{"m":"1.3 / 1.5","e":"suzuki_geral","c":1.5,"t":false,"a0":1998,"a1":null}],"Vitara":[{"m":"1.6 / 2.0","e":"suzuki_geral","c":1.6,"t":false,"a0":2000,"a1":null}],"Grand Vitara":[{"m":"2.0 / 2.4","e":"suzuki_geral","c":2,"t":false,"a0":2006,"a1":2015}],"S-Cross":[{"m":"1.4 Turbo","e":"suzuki_geral","c":1.4,"t":true,"a0":2014,"a1":null},{"m":"1.6","e":"suzuki_geral","c":1.6,"t":false,"a0":2014,"a1":null}],"Swift":[{"m":"1.4 / 1.6","e":"suzuki_geral","c":1.4,"t":false,"a0":2005,"a1":null}]},"JAC":{"J3":[{"m":"1.4 / 1.5 (4A91)","e":"jac_4a9","c":1.4,"t":false,"a0":2011,"a1":2018}],"J5":[{"m":"1.5 (4A91)","e":"jac_4a9","c":1.5,"t":false,"a0":2012,"a1":2018}],"T40":[{"m":"1.5 (4A91)","e":"jac_4a9","c":1.5,"t":false,"a0":2017,"a1":2021}],"T50":[{"m":"1.5 (4A91)","e":"jac_4a9","c":1.5,"t":false,"a0":2018,"a1":2021}],"T60":[{"m":"2.0 Turbo","e":"jac_4a9","c":2,"t":true,"a0":2019,"a1":null}]},"Lifan":{"530":[{"m":"1.5","e":"nm_lifan","c":1.5,"t":false,"a0":2014,"a1":2019}],"620":[{"m":"1.6","e":"nm_lifan","c":1.6,"t":false,"a0":2011,"a1":2017}],"X60":[{"m":"1.8","e":"nm_lifan","c":1.8,"t":false,"a0":2013,"a1":2019}]},"EFFA":{"Motors M100":[{"m":"1.0","e":"nm_effa","c":1,"t":false,"a0":2010,"a1":2016}],"Plutus":[{"m":"1.3","e":"nm_effa","c":1.3,"t":false,"a0":2010,"a1":2016}],"Towner":[{"m":"0.8 / 1.0","e":"nm_effa","c":1,"t":false,"a0":2009,"a1":2016}]},"SsangYong":{"Actyon":[{"m":"2.0 Diesel","e":"nm_ssangyong","c":2,"t":true,"a0":2007,"a1":2015}],"Korando":[{"m":"2.0 Diesel","e":"nm_ssangyong","c":2,"t":true,"a0":2011,"a1":2018}],"Kyron":[{"m":"2.0 Diesel","e":"nm_ssangyong","c":2,"t":true,"a0":2006,"a1":2013}],"Rexton":[{"m":"2.7 Diesel","e":"nm_ssangyong","c":2.7,"t":true,"a0":2004,"a1":2015}]},"Troller":{"T4":[{"m":"3.2 Diesel","e":"nm_troller","c":3.2,"t":true,"a0":2015,"a1":2021},{"m":"3.0 Diesel","e":"nm_troller","c":3,"t":true,"a0":2007,"a1":2014}],"TX4":[{"m":"2.8 Diesel","e":"nm_troller","c":2.8,"t":true,"a0":2002,"a1":2007}]}}}</script>
 <script>
 const DB = JSON.parse(document.getElementById('cat').textContent);
-document.getElementById('totalMarcas').textContent = TMyManutencao.marcas(DB.carros).length;
+
 const $ = i => document.getElementById(i);
 const fmt = n => Math.round(n).toLocaleString('pt-BR');
 const kmInformado = n => Number.isFinite(Number(n)) && Number(n) > 0;
@@ -3088,7 +3067,7 @@ function resumoProxima(c){
 let RETORNO_DOCUMENTO_LEGAL = 'conta-dados';
 let HISTORICO_APP_INICIADO = false;
 let NAVEGANDO_PELO_HISTORICO = false;
-const TELAS_DE_ENTRADA = ['bemvindo','conta','criar-conta','verificar-email','recuperar-senha','recuperacao-enviada','identidade','termos'];
+const TELAS_DE_ENTRADA = ['conta','criar-conta','verificar-email','recuperar-senha','recuperacao-enviada','identidade'];
 
 function estadoDaRota(t){
   const estado = { tmycar:true, tela:t };
@@ -3144,11 +3123,12 @@ window.addEventListener('message', evento => {
 });
 
 function go(t, opcoes={}){
+  if(SAINDO_CONTA && !opcoes.sessao) return;
   const anterior = telaAtual();
   if(document.activeElement && typeof document.activeElement.blur==='function') document.activeElement.blur();
   fecharFolhas();
   conferirTeste();   /* o prazo pode ter estourado com o app em qualquer tela */
-  if(EMAIL_VERIFICACAO_PENDENTE && !['verificar-email','conta','criar-conta','recuperar-senha','recuperacao-enviada','bemvindo'].includes(t))
+  if(EMAIL_VERIFICACAO_PENDENTE && !['verificar-email','conta','criar-conta','recuperar-senha','recuperacao-enviada','conta'].includes(t))
     t = 'verificar-email';
   if(t==='fipe' && !FIPE_ATIVA){ go('painel'); return; }
   if(t==='gastos' && PLANO==='free' && !GASTOS_LIVRE){ abrirOferta(t); return; }
@@ -3159,7 +3139,8 @@ function go(t, opcoes={}){
   document.querySelectorAll('.nitem').forEach(n=>n.classList.toggle('active', n.dataset.n===t));
   document.querySelector('.screen.active').scrollTop = 0;
   registrarRota(t, anterior, opcoes);
-  if(['bemvindo','conta','criar-conta','verificar-email','recuperar-senha','recuperacao-enviada','identidade','termos'].includes(t)) zerarOnboarding();
+  window.TMyEngagement?.screen(t);
+  if(['conta','criar-conta','verificar-email','recuperar-senha','recuperacao-enviada','identidade'].includes(t) && anterior!=='documento-legal') zerarOnboarding();
   if(t==='garagem'){
     pintarGaragem();
     setTimeout(mostrarPedidoNotificacaoNaEntrada, 700);
@@ -3218,8 +3199,8 @@ function pintarGaragem(){
   $('s-garagem').classList.toggle('garage-is-empty', !lista.length);
   const guardados = VEIC.length - lista.length;
   const planoPendente = planoDaContaPendente();
-  $('gPlan').textContent = planoPendente ? '' : PLANO==='free' ? '' : 'Premium';
-  $('gCiclo').textContent = planoPendente ? 'Confirmando plano…' : rotuloCicloPlano();
+  $('gPlan').textContent = planoPendente ? (planoVisualSalvo()?'Premium':'') : PLANO==='free' ? '' : 'Premium';
+  $('gCiclo').textContent = planoPendente ? rotuloPlanoVisual() : rotuloCicloPlano();
   $('gPlan').className = 'plan-premium';
   $('gGreet').textContent = `${saudacao()}, ${USUARIO.nome}`;
   varrerTrial();
@@ -3274,7 +3255,7 @@ function pintarGaragem(){
         <div class="garage-c-status-right" role="img" aria-label="${estadoGaragem.texto}" title="${estadoGaragem.texto}">
           <span class="garage-c-status-icon ${estadoGaragem.classe}" aria-hidden="true">${estadoGaragem.icone}</span></div>
       </div>
-      ${FIPE_ATIVA && PLANO!=='free' ? `<button type="button" class="garage-c-summary" onclick="event.stopPropagation();abrirFipeDaGaragem(${idx})"><span>Tabela FIPE</span>
+      ${planoPendente && v.fipe && v.fipe.valor ? `<div class="garage-c-summary" aria-busy="true"><span>Tabela FIPE</span><strong>${planoVisualSalvo()?esc(v.fipe.valor):'Atualizando acesso…'}</strong></div>` : FIPE_ATIVA && PLANO!=='free' ? `<button type="button" class="garage-c-summary" onclick="event.stopPropagation();abrirFipeDaGaragem(${idx})"><span>Tabela FIPE</span>
         <strong>${v.fipe && v.fipe.valor ? esc(v.fipe.valor) : 'Cotação ainda não consultada'}</strong></button>` : ''}
       <div class="vacts">
         <button type="button" class="vact edit" onclick="event.stopPropagation();pedirEditar(${idx})">${ICO_LAPIS}Editar</button>
@@ -3613,6 +3594,7 @@ function validarCad(){
 function salvarVeiculo(){
   if(!validarCad()) return;
   if(editandoVeic !== null) return salvarEdicao();
+  if(aguardarPlano())return;
   if(ativos().length >= LIMITE()){
     toast(PLANO==='free' ? 'O plano grátis guarda 1 veículo. O Premium guarda até 3.'
                          : 'Você chegou aos 3 veículos do Premium.');
@@ -3648,7 +3630,10 @@ function salvarVeiculo(){
   });
   v.criadoEm = iso(HOJE);
   VEIC.push(v); ativo = VEIC.length-1;
-  varrerPrazos(); varrerPendencias(); persistir(); go('garagem');
+  varrerPrazos(); varrerPendencias();
+  const primeiroVeiculo=VEIC.length===1, contaEvento=UID||CONTEXTO_LOCAL;
+  persistirLocal().then(ok=>{if(ok){if(primeiroVeiculo)window.TMyEngagement?.once('veiculo_cadastrado',contaEvento);mandarParaNuvem();}});
+  go('garagem');
 }
 
 /* ================= PAINEL ================= */
@@ -3918,6 +3903,7 @@ async function salvarServico(){
   mandarParaNuvem(); SERVICO_EDITANDO=null; SERVICO_VEICULO=null;
   $('svAno').innerHTML='';
   go('servicos'); toast('Manutenção salva.');
+  if(pos<0 && gravado)window.TMyEngagement?.maintenance();
   if(pos<0 && ANUNCIOS_TWA) ANUNCIOS_TWA.saved({persisted:gravado});
   } finally { GRAVANDO_MANUTENCAO=false; }
 }
@@ -4907,6 +4893,7 @@ async function salvarTroca(){
   await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));
   if(CONTEXTO_LOCAL!==contextoSalvo)return;
   mandarParaNuvem();
+  window.TMyEngagement?.maintenance();
   if(ANUNCIOS_TWA) ANUNCIOS_TWA.saved({persisted:true});
   } finally {
     GRAVANDO_MANUTENCAO=false;salvarButton.disabled=false;salvarButton.textContent=rotuloSalvar;$('sh').removeAttribute('aria-busy');
@@ -4937,16 +4924,15 @@ async function salvarOdo(){
   const n=Number(soD($('odInput').value)),v=VEIC[ativo];
   if(!v || !Number.isSafeInteger(n) || n<=0)return;
   if(n>999999&&n!==v.km){toast('Informe até 6 dígitos (999.999 km).');return;}
-  if(n===v.km){fecharOdo();return;}
-  const contexto=CONTEXTO_LOCAL,rota=telaAtual(),antes=v.km,avisosAntes=AVISOS.slice();
+  const contexto=CONTEXTO_LOCAL,rota=telaAtual(),antes=v.km,kmDataAntes=v.kmAtualizadoEm,kmValorAntes=v.kmLembreteValor,avisosAntes=AVISOS.slice();
   const emAntes=ULTIMA_GRAVACAO,pendenteAntes=ALTERACOES_PENDENTES;
   GRAVANDO_ODO=true;const button=$('od').querySelector('.cta');button.disabled=true;
   try{
-    v.km=n;
+    v.km=n;v.kmAtualizadoEm=Date.now();v.kmLembreteValor=n;
     const novos=varrerKm(ativo,n,false);
     const gravado=await persistirLocal();
     if(CONTEXTO_LOCAL!==contexto || !VEIC.includes(v))return;
-    if(!gravado){v.km=antes;AVISOS=avisosAntes;ULTIMA_GRAVACAO=emAntes;ALTERACOES_PENDENTES=pendenteAntes;toast('Não foi possível salvar a quilometragem. Tente novamente.');return;}
+    if(!gravado){v.km=antes;v.kmAtualizadoEm=kmDataAntes;v.kmLembreteValor=kmValorAntes;AVISOS=avisosAntes;ULTIMA_GRAVACAO=emAntes;ALTERACOES_PENDENTES=pendenteAntes;toast('Não foi possível salvar a quilometragem. Tente novamente.');return;}
     fecharOdo();
     if(telaAtual()==='painel')pintarPainel();
     if(telaAtual()==='garagem')pintarGaragem();
@@ -4958,7 +4944,19 @@ async function salvarOdo(){
 }
 
 /* ================= AJUSTES ================= */
-const NOTIF = { nGeral:true, nData:true, nKm:true };
+const NOTIF = { nGeral:true, nData:true, nKm:true, nIpva:true, nMultas:true, nSeguro:true };
+const CATEGORIAS_NOTIF=['nData','nKm','nIpva','nMultas','nSeguro'];
+function aplicarPreferenciasNotificacoes(d){
+  if(!d || typeof d!=='object') return;
+  for(const key of ['nGeral',...CATEGORIAS_NOTIF]){
+    NOTIF[key]=typeof d[key]==='boolean'?d[key]:
+      ['nIpva','nMultas','nSeguro'].includes(key)?d.nData===true:true;
+  }
+}
+function avisoGastoAtivo(tipo){
+  const key={ipva:'nIpva',multas:'nMultas',seguro:'nSeguro'}[tipo];
+  return !!key && NOTIF.nGeral && NOTIF[key]===true;
+}
 let PEDIDO_NOTIFICACAO_NESTA_SESSAO = false;
 const CHAVE_CONVITE_NOTIFICACAO = 'tmycar:notificacoes:convite:v1';
 function conviteNotificacaoJaMostrado(){
@@ -4967,31 +4965,39 @@ function conviteNotificacaoJaMostrado(){
 function marcarConviteNotificacaoMostrado(){
   try{ localStorage.setItem(CHAVE_CONVITE_NOTIFICACAO, '1'); }catch(e){}
 }
-const notificacaoDisponivel = () => typeof Notification !== 'undefined';
+const notificacaoDisponivel = () => !!window.TMyNative || typeof Notification !== 'undefined';
 function estadoPermissaoNotificacao(){
+  if(window.TMyNative) return TMyNative.notificationPermission();
   return notificacaoDisponivel() ? Notification.permission : 'unsupported';
 }
 function pushServidorConfigurado(){
+  if(window.TMyNative) return !!(TMyNative.pushConfigured && FUNCTIONS && estadoPermissaoNotificacao()==='granted');
   return !!(FIREBASE_WEB_PUSH_VAPID_KEY && MESSAGING && FUNCTIONS &&
     'serviceWorker' in navigator && estadoPermissaoNotificacao() === 'granted');
 }
 async function registrarPushDaConta(){
   const u = AUTH && AUTH.currentUser;
-  if(!u || !UID || u.uid !== UID || !pushServidorConfigurado()) return false;
+  if(SAINDO_CONTA || !u || !UID || u.uid !== UID || !pushServidorConfigurado()) return false;
+  const epoca=EPOCA_AUTH, uidPush=u.uid;
   try{
     const registro = await obterRegistroPwa();
     if(!registro) return false;
-    const token = await MESSAGING.getToken({
+    const respostaToken = window.TMyNative ? await TMyNative.call('pushToken') : await MESSAGING.getToken({
       vapidKey:FIREBASE_WEB_PUSH_VAPID_KEY,
       serviceWorkerRegistration:registro
     });
-    if(!token) return false;
+    const token=typeof respostaToken==='string' ? respostaToken : respostaToken?.token;
+    if(!token || SAINDO_CONTA || epoca!==EPOCA_AUTH || AUTH?.currentUser?.uid!==uidPush) return false;
     const registrar = FUNCTIONS.httpsCallable('registrarDispositivoPush');
     await registrar({
       token,
       idioma:navigator.language || 'pt-BR',
       plataforma:(navigator.userAgent || 'web').slice(0,180)
     });
+    if(SAINDO_CONTA || epoca!==EPOCA_AUTH || AUTH?.currentUser?.uid!==uidPush) return false;
+    if(window.TMyNative && respostaToken?.generation)
+      await TMyNative.call('pushActivate',{generation:respostaToken.generation});
+    if(SAINDO_CONTA || epoca!==EPOCA_AUTH) return false;
     TOKEN_PUSH_ATUAL = token;
     return true;
   }catch(e){
@@ -5000,6 +5006,13 @@ async function registrarPushDaConta(){
   }
 }
 async function removerPushDaConta(){
+  if(window.TMyNative){
+    try{
+      if(TOKEN_PUSH_ATUAL && AUTH && AUTH.currentUser && FUNCTIONS)
+        await FUNCTIONS.httpsCallable('removerDispositivoPush')({token:TOKEN_PUSH_ATUAL});
+    }finally{ await TMyNative.call('pushDelete').catch(()=>false); TOKEN_PUSH_ATUAL=null; }
+    return true;
+  }
   const u = AUTH && AUTH.currentUser;
   if(!u || !FUNCTIONS || !MESSAGING || estadoPermissaoNotificacao() !== 'granted'){
     TOKEN_PUSH_ATUAL = null;
@@ -5050,7 +5063,8 @@ async function notificarNoCelular(aviso){
     data:{ url:aviso.url || './?abrir=avisos' }
   };
   try{
-    if('serviceWorker' in navigator){
+    if(window.TMyNative){ await TMyNative.notify(aviso.titulo || 'TMy Car',opcoes); }
+    else if('serviceWorker' in navigator){
       const registro = await navigator.serviceWorker.ready;
       await registro.showNotification(aviso.titulo || 'TMy Car', opcoes);
     }else{
@@ -5064,9 +5078,9 @@ async function pedirPermissaoNotificacoes(){
     toast('Este aparelho não oferece notificações pelo navegador. Os avisos continuam dentro do app.');
     pintarNotificacoes(); return 'unsupported';
   }
-  let permissao = Notification.permission;
+  let permissao = estadoPermissaoNotificacao();
   if(permissao === 'default'){
-    try{ permissao = await Notification.requestPermission(); }catch(e){ permissao = 'denied'; }
+    try{ permissao = window.TMyNative ? await TMyNative.requestNotificationPermission() : await Notification.requestPermission(); }catch(e){ permissao = 'denied'; }
   }
   if(permissao === 'granted'){
     const pushAtivo = await registrarPushDaConta();
@@ -5092,16 +5106,15 @@ function mostrarPedidoNotificacaoNaEntrada(){
     pedirPermissaoNotificacoes, 'Permitir notificações');
 }
 function sincronizarNotifUI(){
-  ['nGeral','nData','nKm'].forEach(k=>{
+  ['nGeral',...CATEGORIAS_NOTIF].forEach(k=>{
     const el=$(k); if(!el) return;
     el.classList.toggle('on', !!NOTIF[k]);
-    el.setAttribute('role','switch');
-    el.setAttribute('aria-checked', NOTIF[k] ? 'true' : 'false');
+    el.parentElement.setAttribute('aria-checked', NOTIF[k] ? 'true' : 'false');
   });
-  const ligadas = ['nGeral','nData','nKm'].filter(k => NOTIF[k]).length;
-  if($('cfNotifResumo')) $('cfNotifResumo').textContent = ligadas === 3
-    ? 'As 3 opções estão ativas'
-    : ligadas === 0 ? 'Notificações desativadas' : `${ligadas} de 3 opções ativas`;
+  const ligadas = CATEGORIAS_NOTIF.filter(k => NOTIF[k]).length;
+  if($('cfNotifResumo')) $('cfNotifResumo').textContent = ligadas === 5
+    ? 'Todas as categorias estão ativas'
+    : ligadas === 0 ? 'Notificações desativadas' : `${ligadas} de 5 categorias ativas`;
   const status = $('nPermissaoStatus');
   if(status){
     const p = estadoPermissaoNotificacao();
@@ -5117,13 +5130,13 @@ async function togNotif(id){
   if(!Object.prototype.hasOwnProperty.call(NOTIF,id)) return;
   if(id==='nGeral'){
     const novo=!NOTIF.nGeral;
-    NOTIF.nGeral=novo; NOTIF.nData=novo; NOTIF.nKm=novo;
+    NOTIF.nGeral=novo; CATEGORIAS_NOTIF.forEach(k=>NOTIF[k]=novo);
   }else{
     NOTIF[id]=!NOTIF[id];
     /* Se um aviso específico é ligado, o mestre também precisa estar ligado. */
     if(NOTIF[id]) NOTIF.nGeral=true;
     /* Se os dois avisos específicos forem desligados, o mestre acompanha o estado real. */
-    if(!NOTIF.nData && !NOTIF.nKm) NOTIF.nGeral=false;
+    if(!CATEGORIAS_NOTIF.some(k=>NOTIF[k])) NOTIF.nGeral=false;
   }
   sincronizarNotifUI();
   varrerPrazos(); varrerPendencias(); persistir(); pintarSino();
@@ -5136,6 +5149,16 @@ const ativos = () => VEIC.map((v,i)=>({v,i})).filter(x=>!x.v.inativo);
 const LIMITE = () => PLANO==='free' ? 1 : 3;
 let TIMER_DOWNGRADE = null;
 const planoDaContaPendente = () => !CONTA.local && !!UID && !ASSINATURA_CARREGADA;
+function planoVisualSalvo(){return planoDaContaPendente()&&CONTEXTO_LOCAL===`uid:${UID}` ? window.TMyPlanDisplay?.read(UID,CONTA.local) : null;}
+function aguardarPlano(){if(!planoDaContaPendente())return false;toast('Estamos atualizando seu plano. Tente novamente em instantes.');return true;}
+function rotuloPlanoVisual(){const c=planoVisualSalvo();return c?(c.cycle==='teste'?'Teste':c.cycle==='anual'?'Anual':'Mensal'):'Atualizando plano…';}
+
+// Presentation gate only: does not authorize a plan or delay Auth/App Check.
+window.TMyBootPlan={
+  pending:()=>!!(!planoVisualSalvo() && window.TMyNative && carregado && ONBOARD && !CONTA.local && UID &&
+    (AUTH?.currentUser?.uid!==UID || !ASSINATURA_CARREGADA) && telaAtual()==='garagem'),
+  fallback:()=>{if(planoDaContaPendente())toast('Exibindo os dados salvos. Seu plano será confirmado quando a conexão responder.');}
+};
 
 let dgEscolhido = 0;
 function abrirDowngrade(){
@@ -5254,9 +5277,10 @@ let RESTAURACAO_PLAY_UID = null;
 let ATIVANDO_ASSINATURA = false;
 const planoAtual = () => PLANO === 'free' ? 'free' : CICLO;
 const emTeste = () => PLANO === 'premium' && CICLO === 'teste';
-const rotuloCicloPlano = () => PLANO === 'free' ? 'Free' : (emTeste() ? 'Teste' : (CICLO === 'anual' ? 'Anual' : 'Mensal'));
+const rotuloCicloPlano = () => planoDaContaPendente() ? rotuloPlanoVisual() : PLANO === 'free' ? 'Free' : (emTeste() ? 'Teste' : (CICLO === 'anual' ? 'Anual' : 'Mensal'));
 const diasDeTeste = () => TRIAL.fim ? Math.ceil((TRIAL.fim - Date.now()) / 864e5) : 0;
 function resumoPlanoAtual(){
+  if(planoDaContaPendente())return planoVisualSalvo()?'Premium · '+rotuloPlanoVisual():'Atualizando seu plano…';
   let resumo;
   if(PLANO === 'free') resumo = 'Plano atual: grátis';
   else if(emTeste()){
@@ -5283,6 +5307,7 @@ function conferirTeste(){
   if(planoDaContaPendente()) return false;
   conferirPeriodo();   /* o período pago pode ter vencido também */
   if(!emTeste() || !TRIAL.fim || Date.now() < TRIAL.fim) return false;
+  window.TMyEngagement?.trial(UID,Number(TRIAL.fim),false);
   PLANO = 'free'; CICLO = 'anual';
   persistir(); atualizarNav();
   return true;
@@ -5341,6 +5366,7 @@ function abrirAssinaturasGooglePlay(){
 }
 
 function escolherPlano(id){
+  if(aguardarPlano())return;
   if(id === planoAtual()) return;
   /* assinatura pertence à conta, não ao aparelho: sem conta não há como restaurar */
   if(id !== 'free' && CONTA.local){
@@ -5392,6 +5418,7 @@ ICONES.wallet=UI_SVG.wallet; ICONES.wrench=UI_SVG.wrench; ICONES.gauge=UI_SVG.ga
 const ico = n => ICONES[n] || '';
 
 function pintarPlanos(){
+  if(planoDaContaPendente()){atualizarResumoPlano();$('cfPlanos').innerHTML='<p class="pinfo">Atualizando os detalhes do seu plano…</p>';return;}
   const atual = planoAtual();
   const pago  = pagoAtivo();
   atualizarResumoPlano();
@@ -5448,13 +5475,16 @@ function pintarConfig(){
     : (CONTA.email || 'Acesso, termos e exclusão da conta');
   sincronizarNotifUI();
   $('cfVersao').innerHTML = `TMy Car - Manutenção na palma da mão<br>
-    Versão ${esc(VERSAO_APP.split('-')[0])} - Dados da tabela FIPE fornecidos por API pública.`;
+    Versão ${esc(VERSAO_APP.split('-')[0])}`;
 }
 
 function pintarNotificacoes(){
-  $('icNGeral').innerHTML = ico('wrench');
-  $('icNData').innerHTML  = ico('calendar');
-  $('icNKm').innerHTML    = ico('gauge');
+  $('icNGeral').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>';
+  $('icNData').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a3 3 0 0 1-4.24-4.24l6.91-6.91a6 6 0 0 1 7.94-7.94L14.7 6.3Z"/></svg>';
+  $('icNKm').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a10 10 0 1 1 16 0H4ZM12 5v2M5 9l1.5 1M19 9l-1.5 1M12 15l4-5"/><circle cx="12" cy="15" r="1"/></svg>';
+  $('icNIpva').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 11h18M7 15h3M14 15h3M7 18h3"/></svg>';
+  $('icNMultas').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3ZM14 3v6h6M12 12v3M12 18h.01"/></svg>';
+  $('icNSeguro').innerHTML='<svg class="notification-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3ZM8 12l3 3 5-6"/></svg>';
   sincronizarNotifUI();
 }
 
@@ -5558,7 +5588,7 @@ async function obterServicoGooglePlay(){
 function atualizarPrecosGooglePlay(detalhes){
   const produtos = Object.values(PRODUTOS_GOOGLE_PLAY);
   if(!Array.isArray(detalhes) || !detalhes.length) return false;
-  DETALHES_GOOGLE_PLAY = {};
+  if(limparPrecos)DETALHES_GOOGLE_PLAY = {};
   detalhes.forEach(item => {
     const id = idDetalheGooglePlay(item);
     if(produtos.includes(id)) DETALHES_GOOGLE_PLAY[id] = item;
@@ -5591,7 +5621,16 @@ function atualizarPrecosGooglePlay(detalhes){
   if($('s-planos').classList.contains('active')) pintarPlanos();
   return true;
 }
-function invalidarPreparacaoGooglePlay(){
+let CACHE_PRECOS_PLAY=null;
+function detalhesPlayComCache(servico,uid){
+  const old=CACHE_PRECOS_PLAY;
+  if(old&&old.uid===uid&&old.expira>Date.now())return old.promessa;
+  const entry={uid,expira:Date.now()+5*60*1000,promessa:null};CACHE_PRECOS_PLAY=entry;
+  entry.promessa=servico.getDetails(Object.values(PRODUTOS_GOOGLE_PLAY)).catch(e=>{if(CACHE_PRECOS_PLAY===entry)CACHE_PRECOS_PLAY=null;throw e;});
+  return entry.promessa;
+}
+function invalidarPreparacaoGooglePlay(limparPrecos=true){
+  if(limparPrecos)CACHE_PRECOS_PLAY=null;
   SESSAO_OFERTA_PLAY++;
   PREPARACAO_GOOGLE_PLAY = null;
   DETALHES_GOOGLE_PLAY = {};
@@ -5625,7 +5664,7 @@ function prepararCompraGooglePlay(){
     const servico = await obterServicoGooglePlay();
     if(!servico) return null;
     const [detalhes, compras] = await Promise.all([
-      servico.getDetails(Object.values(PRODUTOS_GOOGLE_PLAY)),
+      detalhesPlayComCache(servico,uid),
       servico.listPurchases()
     ]);
     if(!Array.isArray(detalhes) || !detalhes.length || !Array.isArray(compras))
@@ -5643,7 +5682,9 @@ function prepararCompraGooglePlay(){
   return p.promessa;
 }
 function abrirOferta(origem){
-  invalidarPreparacaoGooglePlay();
+  if(aguardarPlano())return;
+  window.TMyEngagement?.screen('planos');
+  invalidarPreparacaoGooglePlay(false);
   ofOrigem = origem || 'gastos';
   const atual = document.querySelector('.screen.active');
   ofTelaAnterior = (atual && atual.id) ? atual.id.replace('s-','') : 'garagem';
@@ -5676,7 +5717,8 @@ function abrirOferta(origem){
     console.warn('Não foi possível antecipar a consulta da Google Play.', e));
 }
 function fecharOferta(){
-  invalidarPreparacaoGooglePlay();
+  window.TMyEngagement?.screen(telaAtual());
+  invalidarPreparacaoGooglePlay(false);
   $('ofBg').classList.remove('on'); $('of').classList.remove('on');
 }
 let ATIVANDO_TESTE = false;
@@ -5729,6 +5771,7 @@ async function chamarAtivacaoTeste(){
   return chamarFuncaoProtegida('ativarTesteGratis', {});
 }
 async function iniciarTesteGratis(){
+  if(aguardarPlano())return;
   /* defesa para um botão antigo ainda visível enquanto o estado era atualizado */
   if(TRIAL.usado){ abrirOferta('premium'); return; }
   if(CONTA.local){
@@ -5742,7 +5785,9 @@ async function iniciarTesteGratis(){
   const bt = $('ofBotao');
   if(bt){ bt.disabled = true; bt.textContent = 'Ativando…'; }
   try{
+    const uidTesteEvento=UID;
     const ativacao = await chamarAtivacaoTeste();
+    if(UID===uidTesteEvento && ativacao && !ativacao.restaurado && !ativacao.jaAtivo)window.TMyEngagement?.once('trial_start',(UID||'')+'|'+ativacao.testeFim);
     await puxarAssinatura();
     const restaurados = promoverGuardados();
     corrigirAtivo();
@@ -5878,6 +5923,12 @@ async function ativarPremium(){
       toast('Para assinar, abra o TMy Car instalado pela Google Play.');
       return;
     }
+    // Display prices may be cached; refresh purchase data before billing.
+    const fresh = await preparado.servico.getDetails(Object.values(PRODUTOS_GOOGLE_PLAY));
+    if(!contaGooglePlayAtual(uidCompra)||sessaoCompra!==SESSAO_OFERTA_PLAY||!$('of').classList.contains('on'))return;
+    atualizarPrecosGooglePlay(fresh);preparado.detalhes={...DETALHES_GOOGLE_PLAY};
+    preparado.compras=await preparado.servico.listPurchases();
+    if(!contaGooglePlayAtual(uidCompra)||sessaoCompra!==SESSAO_OFERTA_PLAY||!$('of').classList.contains('on'))return;
     const productId = PRODUTOS_GOOGLE_PLAY[cicloCompra];
     const detalhe = preparado.detalhes[productId];
     const preco = precoDetalheGooglePlay(detalhe);
@@ -5944,6 +5995,7 @@ async function ativarPremium(){
     const purchaseToken = tokenDaCompraGooglePlay(respostaPagamento && respostaPagamento.details);
     if(!purchaseToken) throw new Error('A Google Play não devolveu o comprovante da compra.');
     await validarCompraGooglePlay(productId, purchaseToken);
+    if(contaGooglePlayAtual(uidCompra))window.TMyEngagement?.once('subscribe',purchaseToken);
     try{ await respostaPagamento.complete('success'); }catch(e){}
     respostaPagamento = null;
     if(!contaGooglePlayAtual(uidCompra)) return;
@@ -5971,16 +6023,16 @@ async function ativarPremium(){
 }
 
 let REGISTROS = [];
-let CLIENTES = [], COMPROVANTES = [];
+let CLIENTES = [], COMPROVANTES = [], VIAGENS = [];
 async function salvarDadosFerramentas(tipo, lista){
-  if(!['clientes','comprovantes'].includes(tipo)||!Array.isArray(lista))return false;
-  if(lista.length>(tipo==='clientes'?100:200))return false;
+  if(!['clientes','comprovantes','viagens'].includes(tipo)||!Array.isArray(lista))return false;
+  if(lista.length>(tipo==='comprovantes'?200:100))return false;
   const contexto=CONTEXTO_LOCAL;
-  const anterior=tipo==='clientes'?CLIENTES:COMPROVANTES;
-  if(tipo==='clientes')CLIENTES=lista;else COMPROVANTES=lista;
+  const anterior=tipo==='clientes'?CLIENTES:tipo==='viagens'?VIAGENS:COMPROVANTES;
+  if(tipo==='clientes')CLIENTES=lista;else if(tipo==='viagens')VIAGENS=lista;else COMPROVANTES=lista;
   const ok=await persistirLocal();
   if(CONTEXTO_LOCAL!==contexto)return false;
-  if(!ok){if(tipo==='clientes')CLIENTES=anterior;else COMPROVANTES=anterior;return false;}
+  if(!ok){if(tipo==='clientes')CLIENTES=anterior;else if(tipo==='viagens')VIAGENS=anterior;else COMPROVANTES=anterior;return false;}
   mandarParaNuvem();
   return true;
 }
@@ -6057,8 +6109,7 @@ function formManual(){
       </div>
       ${agendavel?`<div class="field"><label class="flabel" for="mVencimento">Vencimento</label><input id="mVencimento" type="date" value="${r?esc(r.vencimento||r.data):''}">
         <label class="gasto-check"><input id="mPago" type="checkbox" ${pago?'checked':''} onchange="atualizarStatusGasto()">Já foi pago</label>
-        <label class="gasto-check"><input id="mNotificar" type="checkbox" ${r&&r.lembrete&&!pago?'checked':''} ${pago?'disabled':''} onchange="ativarLembreteGasto()">Lembrar 7 dias antes e no vencimento</label>
-        <p id="mNotifInfo" class="tools-note">O lembrete depende das notificações permitidas e dos dados sincronizados com sua conta. Pagamentos marcados como pagos não geram lembretes.</p></div>`:''}
+        </div>`:''}
       ${cfg.km ? `<div class="field"><label class="flabel">KM</label>
         <input class="mono" id="mKm" inputmode="numeric" placeholder="opcional"
           value="${r && r.km ? fmt(r.km) : (kmSugerido ? fmt(kmSugerido) : '')}"
@@ -6082,15 +6133,7 @@ function abrirManual(i, tipo = 'manutencao'){
   mostrarFolha('mn');
 }
 function atualizarStatusGasto(){
-  const pago=$('mPago').checked;$('mData').disabled=!pago;$('mNotificar').disabled=pago;
-  if(pago)$('mNotificar').checked=false;
-}
-async function ativarLembreteGasto(){
-  const checkbox=$('mNotificar'), info=$('mNotifInfo');if(!checkbox||!checkbox.checked)return;
-  if(CONTA.local){info.textContent='No modo sem conta, o lembrete aparece ao abrir o app. Entre em sua conta para receber com o app fechado.';return;}
-  if(!NOTIF.nGeral||!NOTIF.nData){info.textContent='Ative também os avisos gerais e por data em Ajustes → Notificações.';return;}
-  const permissao=await pedirPermissaoNotificacoes();
-  if($('mNotifInfo')===info)info.textContent=permissao==='granted'?'Permissão concedida. Salve o gasto para programar o lembrete.':'Sem permissão no celular. Você pode ativá-la em Ajustes; os avisos continuam dentro do app.';
+  $('mData').disabled=!$('mPago').checked;
 }
 function fecharManual(){
   $('mnBg').classList.remove('on'); $('mn').classList.remove('on'); editandoIdx = null; tipoGastoAtual = 'manutencao';
@@ -6108,7 +6151,7 @@ function salvarManual(){
   try{TMyGastos.validar({valor,data,tipo:tipoGastoAtual,vencimento});}catch(e){erro(e.message);return;}
   const vi = $('mVeic') ? +$('mVeic').value : 0;
   if(!VEIC[vi]||VEIC[vi].inativo){erro('Selecione um veículo ativo.');return;}
-  const campos={pago,vencimento,lembrete:agendavel&&!pago&&$('mNotificar').checked};
+  const campos={pago,vencimento,lembrete:agendavel&&!pago};
 
   const kmInfo = $('mKm') ? (parseInt(soD($('mKm').value)||'0',10) || null) : null;
   if(editandoIdx !== null){
@@ -6325,7 +6368,7 @@ function escolherAno(a){
 
 function pintarGastos(){
   conferirTeste();
-  $('gtPlan').textContent = PLANO==='free' ? '' : 'Premium';
+  $('gtPlan').textContent = planoDaContaPendente() ? (planoVisualSalvo()?'Premium':'') : PLANO==='free' ? '' : 'Premium';
   $('gtCiclo').textContent = rotuloCicloPlano();
   $('gtPlan').className = 'plan-premium';
   const temVeiculos = ativos().length > 0;
@@ -6396,7 +6439,7 @@ function zerarOnboarding(){
     ['obEmail','obSenha','obEmailCriar','obSenhaCriar','obSenhaConfirmar','obEmailRecuperar','obNome','obSobre']
       .forEach(i => { if($(i)) $(i).value = ''; });
   ['obMsgConta','obMsgCriar','obMsgRecuperar','obMsgVerificacao','obMsgNome'].forEach(i => { if($(i)) $(i).innerHTML = ''; });
-  if($('obTermos')) $('obTermos').classList.toggle('on', !!CONSENT.termos);
+  if($('obTermos')) { $('obTermos').classList.toggle('on', !!CONSENT.termos); $('obTermos').setAttribute('aria-pressed',String(!!CONSENT.termos)); }
   if($('obEntrar')) $('obEntrar').style.opacity = CONSENT.termos ? 1 : .4;
 }
 
@@ -6447,6 +6490,9 @@ let PERSISTENCIA_NUVEM = Promise.resolve(false);
    que ele terminou de escolher o armazenamento antes de entrar ou restaurar. */
 let PERSISTENCIA_AUTH = Promise.resolve('pendente');
 let PRIMEIRO_ESTADO_AUTH = Promise.resolve(null);
+let SAINDO_CONTA = false, SAIDA_EM_CURSO = null;
+let ENTRADA_GOOGLE_EM_CURSO = false;
+let EPOCA_AUTH = 0, ABERTURA_CONCLUIDA = false;
 let PARAR_OUVINTE_NUVEM = null, OUVINTE_NUVEM_UID = null;
 let PARAR_OUVINTE_ASSINATURA = null, OUVINTE_ASSINATURA_UID = null;
 let ASSINATURA_IMPRESSAO = '';
@@ -6461,7 +6507,7 @@ function contaPrecisaVerificacao(u){
    sincronização é compartilhada para a decisão de tela nunca usar um estado
    local antigo antes de o perfil da conta chegar. */
 function sincronizarContaAutenticada(u){
-  if(!u) return Promise.resolve({ existe:false, perfilConcluido:false });
+  if(!u || SAINDO_CONTA) return Promise.resolve({ existe:false, perfilConcluido:false });
   if(contaPrecisaVerificacao(u)){
     EMAIL_VERIFICACAO_PENDENTE = u.email || null;
     UID = null;
@@ -6480,15 +6526,20 @@ function sincronizarContaAutenticada(u){
     const atualAposTroca = AUTH && AUTH.currentUser;
     if(!atualAposTroca || atualAposTroca.uid !== u.uid || !contextoDeUsuarioAtivo(u.uid))
       return { existe:false, perfilConcluido:false, descartado:true };
+    lembrarSessaoLocal(u);
     EMAIL_VERIFICACAO_PENDENTE = null;
     UID = u.uid;
     CONTA = { email:u.email || null, local:false };
     if(u.displayName && !USUARIO.nome) USUARIO.nome = u.displayName.split(' ')[0];
     // Start the protected subscription listener immediately: its own Firestore
     // cache can confirm the plan without trusting legacy localStorage flags.
+    window.TMySessionUI?.mark('cache-conta-pronto');
+    const atualizarEmSegundoPlano = async() => {
+    await PERSISTENCIA_NUVEM;
+    if(SAINDO_CONTA || !contextoDeUsuarioAtivo(u.uid) || AUTH?.currentUser?.uid!==u.uid)
+      return {descartado:true};
     iniciarOuvinteAssinatura(u.uid);
     puxarAssinatura().catch(() => false);
-    const atualizarEmSegundoPlano = async() => {
     const resultado = await puxarDaNuvem();
     if(!contextoDeUsuarioAtivo(u.uid)) return { ...resultado, descartado:true };
     iniciarOuvinteNuvem(u.uid);
@@ -6506,7 +6557,12 @@ function sincronizarContaAutenticada(u){
       atualizacao.catch(e=>avisarFalhaNuvem(e));
       return {existe:true,perfilConcluido:true,restauradoDoCache:true};
     }
-    return atualizacao;
+    const resultado=await atualizacao;
+    if(resultado.erro){
+      SINCRONIZACAO_UID=null; SINCRONIZACAO_CONTA=null;
+      throw new Error('Não foi possível recuperar sua conta. Confira a conexão e tente novamente.');
+    }
+    return resultado;
   })();
   return SINCRONIZACAO_CONTA;
 }
@@ -6583,11 +6639,13 @@ function normalizarAssinatura(d){
   };
 }
 
-function aplicarAssinatura(d, avisar=false, uidOrigem=null){
+function aplicarAssinatura(d, avisar=false, uidOrigem=null, servidor=false){
   if(uidOrigem){
     const atual = AUTH && AUTH.currentUser;
     if(!atual || atual.uid !== uidOrigem || !contextoDeUsuarioAtivo(uidOrigem)) return false;
   }
+  if(servidor&&uidOrigem)window.TMyPlanDisplay?.save(uidOrigem,d);
+  window.TMySessionUI?.mark(servidor?'plano-servidor':'plano-cache');
   const a = normalizarAssinatura(d);
   const impressao = JSON.stringify(a);
   const mudou = ASSINATURA_IMPRESSAO && ASSINATURA_IMPRESSAO !== impressao;
@@ -6598,6 +6656,7 @@ function aplicarAssinatura(d, avisar=false, uidOrigem=null){
   PLANO_ATE = a.PLANO_ATE;
   PLANO_AGENDADO = a.PLANO_AGENDADO;
   ASSINATURA_CARREGADA = true;
+  window.TMyEngagement?.trial(UID,Number(TRIAL.fim),CICLO==='teste' && PLANO==='premium');
   const restaurados = eraFree && PLANO === 'premium' ? promoverGuardados() : 0;
   corrigirAtivo();
   if(restaurados && UID) persistir(); else persistirLocal(false);
@@ -6620,7 +6679,7 @@ async function puxarAssinatura(){
       return { existe:false, descartado:true };
     if(doc.metadata && (doc.metadata.hasPendingWrites || (!doc.exists && doc.metadata.fromCache)))
       return {existe:false,pendente:true};
-    aplicarAssinatura(doc.exists ? doc.data() : null, false, uidConsulta);
+    aplicarAssinatura(doc.exists ? doc.data() : null, false, uidConsulta, !doc.metadata.fromCache);
     return { existe:doc.exists };
   }catch(e){
     // Network failure is not proof of Free. Keep the plan pending (no ads or
@@ -6638,7 +6697,7 @@ function iniciarOuvinteAssinatura(uidConta){
     doc => {
       if(!contextoDeUsuarioAtivo(uidConta) || doc.metadata.hasPendingWrites ||
          (!doc.exists && doc.metadata.fromCache)) return;
-      aplicarAssinatura(doc.exists ? doc.data() : null, !doc.metadata.fromCache, uidConta);
+      aplicarAssinatura(doc.exists ? doc.data() : null, !doc.metadata.fromCache, uidConta, !doc.metadata.fromCache);
     },
     e => console.warn('Não foi possível acompanhar a assinatura.', e)
   );
@@ -6662,7 +6721,7 @@ function iniciarAppCheck(){
       provider = { getToken: async () => {
         if(!window.TMyNative || typeof TMyNative.getAppCheckToken !== 'function')
           throw new Error('Atualize o TMy Car pela Google Play para verificar a segurança.');
-        const result = await TMyNative.getAppCheckToken();
+        const result = await window.TMySessionUI.measure('appcheck',()=>TMyNative.getAppCheckToken());
         if(!result || typeof result.token !== 'string' || !result.token ||
            !Number.isFinite(result.expireTimeMillis) || result.expireTimeMillis <= Date.now())
           throw new Error('A verificação de segurança do Android é inválida ou expirou.');
@@ -6674,8 +6733,14 @@ function iniciarAppCheck(){
     }
     APP_CHECK = firebase.appCheck();
     APP_CHECK.activate(provider, true /* renova automaticamente o token */);
-    // Replace any previously cached reCAPTCHA token after upgrading the native app.
-    if(nativo) APP_CHECK.getToken(true).catch(()=>{});
+    // Migrate legacy web attestation once; later starts reuse the SDK cache.
+    if(nativo){
+      let migrado=false;
+      try{migrado=localStorage.getItem('tmycar:appcheck:native:v1')==='1';}catch(e){}
+      APP_CHECK.getToken(!migrado).then(r=>{
+        if(r && r.token)try{localStorage.setItem('tmycar:appcheck:native:v1','1');}catch(e){}
+      }).catch(()=>{});
+    }
     return true;
   }catch(e){
     console.warn('App Check não pôde ser iniciado neste ambiente.', e);
@@ -6684,8 +6749,15 @@ function iniciarAppCheck(){
 }
 
 async function tratarEstadoAuth(u){
+  const passagem=++EPOCA_AUTH;
+  const localAnterior=SESSAO_LOCAL_ABERTA;
+  window.TMySessionUI?.mark('auth-recebido');
+  if(SAINDO_CONTA) return;
   invalidarPreparacaoGooglePlay();
-  await PERSISTENCIA_NUVEM;
+  if(localAnterior && (!u || u.uid!==localAnterior || contaPrecisaVerificacao(u))){
+    fecharFolhas();esquecerSessaoLocal();
+    if(carregado)go('conta');
+  }
   if(u){
     if(contaPrecisaVerificacao(u)){
       pararOuvinteNuvem();
@@ -6697,19 +6769,20 @@ async function tratarEstadoAuth(u){
       if(carregado && telaAtual() !== 'criar-conta') mostrarVerificacaoEmail(u.email);
     }else{
       const entrada = await sincronizarContaAutenticada(u);
-      if(!contextoDeUsuarioAtivo(u.uid)) return;
+      if(passagem!==EPOCA_AUTH || SAINDO_CONTA || !contextoDeUsuarioAtivo(u.uid)) return;
       if(carregado){
         const atual = telaAtual();
         if(entrada && entrada.perfilConcluido &&
-           ['bemvindo','conta','criar-conta','verificar-email'].includes(atual))
+           ['conta','criar-conta','verificar-email'].includes(atual))
           go('garagem');
-        else if(entrada && !entrada.perfilConcluido && atual === 'bemvindo')
+        else if(entrada && !entrada.perfilConcluido && atual === 'conta')
           go('identidade');
         if(entrada && entrada.importacaoDisponivel)
           setTimeout(oferecerImportacaoAnonima, 180);
       }
     }
   }else{
+    esquecerSessaoLocal();
     pararOuvinteNuvem();
     await ativarContextoAnonimo();
     UID = null;
@@ -6756,10 +6829,11 @@ function iniciarFirebase(){
     /* Precisa acontecer antes de Auth e Firestore para que as primeiras
        solicitações ao Firebase já levem o token do App Check. */
     iniciarAppCheck();
+    // Browser Auth retains its popup/redirect resolver.
     AUTH  = firebase.auth();
     NUVEM = firebase.firestore();
     try{
-      if(typeof firebase.messaging === 'function' && firebase.messaging.isSupported()){
+      if(!window.TMyNative && typeof firebase.messaging === 'function' && firebase.messaging.isSupported()){
         MESSAGING = firebase.messaging();
         MESSAGING.onMessage(payload => mostrarPushEmPrimeiroPlano(payload).catch(() => false));
       }
@@ -6770,7 +6844,7 @@ function iniciarFirebase(){
     /* No navegador o cache persistente vem desligado. Ativá-lo faz Safari,
        Chrome e Firefox guardarem também as gravações ainda não confirmadas e
        enviarem tudo quando a conexão voltar. */
-    PERSISTENCIA_NUVEM = NUVEM.enablePersistence({ synchronizeTabs:true })
+    PERSISTENCIA_NUVEM = NUVEM.enablePersistence()
       .then(() => true)
       .catch(e => {
         const c = String(e && e.code || '');
@@ -6794,24 +6868,26 @@ function iniciarFirebase(){
     /* A restauração do usuário é assíncrona. Guardar a primeira passagem do
        observador impede que carregar() mostre "Entrar" enquanto o Firebase
        ainda está recuperando uma sessão LOCAL válida do aparelho. */
-    PRIMEIRO_ESTADO_AUTH = new Promise(resolve => {
+    PRIMEIRO_ESTADO_AUTH = new Promise((resolve,reject) => {
       let primeiro = true;
       PERSISTENCIA_AUTH.then(() => AUTH.onAuthStateChanged(
           u => {
             const processamento = Promise.resolve(tratarEstadoAuth(u));
             if(primeiro){
               primeiro = false;
-              processamento.then(() => resolve(u || null), () => resolve(u || null));
+              processamento.then(() => resolve(u || null), reject);
+            }else{
+              processamento.catch(()=>window.TMySessionUI?.bootError());
             }
           },
           erro => {
             console.warn('Não foi possível restaurar o estado do login.', erro);
-            if(primeiro){ primeiro = false; resolve(null); }
+            if(primeiro){ primeiro = false; reject(erro); }
           }
         )
       ).catch(erro => {
         console.warn('Persistência permanente do login indisponível.', erro);
-        if(primeiro){ primeiro = false; resolve(null); }
+        if(primeiro){ primeiro = false; reject(erro); }
       });
     });
     return true;
@@ -6821,16 +6897,10 @@ function iniciarFirebase(){
   }
 }
 
-async function aguardarRestauracaoAuth(limiteMs=15000){
-  let temporizador;
-  try{
-    return await Promise.race([
-      PRIMEIRO_ESTADO_AUTH,
-      new Promise(resolve => { temporizador = setTimeout(() => resolve(AUTH && AUTH.currentUser || null), limiteMs); })
-    ]);
-  }finally{
-    if(temporizador) clearTimeout(temporizador);
-  }
+async function aguardarRestauracaoAuth(){
+  // A deadline is not evidence of logout. The splash offers recovery while
+  // this promise remains pending; only the Auth observer chooses the account.
+  return PRIMEIRO_ESTADO_AUTH;
 }
 const telaAtual = () => { const a = document.querySelector('.screen.active'); return a ? a.id.replace('s-','') : ''; };
 
@@ -7061,10 +7131,14 @@ async function usarOutroEmailVerificacao(){
 }
 
 async function entrarComGoogle(origem='conta'){
+  if(ENTRADA_GOOGLE_EM_CURSO) return;
   const alvo = origem === 'criar-conta' ? 'obMsgCriar' : 'obMsgConta';
   if(!temFirebase(alvo)) return;
   if(!ambientePermiteLoginGoogle(alvo)) return;
   const bt = $(origem === 'criar-conta' ? 'btGoogleCriar' : 'btGoogleLogin');
+  ENTRADA_GOOGLE_EM_CURSO = true;
+  window.TMySessionUI?.busy(true,'login');
+  window.TMySessionUI?.mark('login-inicio');
   bt.disabled = true; bt.setAttribute('aria-busy','true');
   obMsg(alvo,'');
   try{
@@ -7073,21 +7147,31 @@ async function entrarComGoogle(origem='conta'){
     provedor.setCustomParameters({ prompt:'select_account' });
     /* No Android instalado, o redirecionamento é mais estável que uma janela
        sobre a TWA e conserva a sessão no mesmo contexto do aplicativo. */
-    const androidInstalado = /Android/i.test(navigator.userAgent);
+    const androidInstalado = !window.TMyNative && /Android/i.test(navigator.userAgent);
     if(androidInstalado){
       sessionStorage.setItem('tmycar:retorno-google', origem);
       await AUTH.signInWithRedirect(provedor);
       return;
     }
-    const cred = await AUTH.signInWithPopup(provedor);
+    let cred;
+    if(window.TMyNative){
+      const identity = await TMyNative.signIn();
+      if(!APP_CHECK) throw new Error('Verificação de segurança indisponível. Atualize o app.');
+      await APP_CHECK.getToken(false);
+      cred = await AUTH.signInWithCredential(firebase.auth.GoogleAuthProvider.credential(identity.idToken));
+    }else cred = await AUTH.signInWithPopup(provedor);
+    if(cred.additionalUserInfo?.isNewUser)window.TMyEngagement?.once('cadastro_concluido',cred.user.uid);
     const entrada = await sincronizarContaAutenticada(cred.user);
     obMsg(alvo,'');
     origemIdentidade = origem;
     navegarDepoisDaAutenticacao(entrada);
+    window.TMySessionUI?.mark('login-pronto');
   }catch(e){
     const m = erroAuth(e);
     obMsg(alvo, m);   /* vazio quando a pessoa só desistiu */
   }finally{
+    ENTRADA_GOOGLE_EM_CURSO = false;
+    window.TMySessionUI?.busy(false);
     bt.disabled = false; bt.removeAttribute('aria-busy');
   }
 }
@@ -7129,6 +7213,7 @@ async function criarConta(){
   try{
     await PERSISTENCIA_AUTH;
     const cred = await AUTH.createUserWithEmailAndPassword(e, s);
+    window.TMyEngagement?.once('cadastro_concluido',cred.user.uid);
     obMsg('obMsgCriar','');
     mostrarVerificacaoEmail(cred.user.email);
     await enviarVerificacaoEmail();
@@ -7162,20 +7247,67 @@ async function recuperarSenha(){
   mostrarRecuperacaoEnviada(e);
 }
 
-async function sairDaConta(){
-  /* Salva somente no espaço desta conta. A troca para o espaço anônimo ocorre
-     antes de qualquer nova renderização, evitando resíduos no aparelho. */
-  const uidSaindo = UID;
-  if(contextoDeUsuarioAtivo(uidSaindo)) await persistirLocal(false);
-  if(contextoDeUsuarioAtivo(uidSaindo)) await salvarNaNuvemAgora();
-  if(contextoDeUsuarioAtivo(uidSaindo)) await removerPushDaConta();
-  if(AUTH && AUTH.currentUser){ try{ await AUTH.signOut(); }catch(e){} }
-  SINCRONIZACAO_UID = null; SINCRONIZACAO_CONTA = null;
-  await ativarContextoAnonimo();
-  CONTA = { email:null, local:true }; UID = null;
-  EMAIL_VERIFICACAO_PENDENTE = null;
-  await persistirLocal(false);
-  go('bemvindo');
+function sairDaConta(){ return encerrarSessao(false); }
+
+function encerrarSessao(usarAnonimo){
+  if(SAIDA_EM_CURSO) return SAIDA_EM_CURSO;
+  SAINDO_CONTA=true; ++EPOCA_AUTH;
+  esquecerSessaoLocal();
+  if(UID) FILAS_NUVEM.delete(UID);
+  window.TMySessionUI?.busy(true);
+  window.TMySessionUI?.mark('saida-inicio');
+  SAIDA_EM_CURSO=(async()=>{
+    const uidSaindo=UID;
+    try{
+      // A local, per-account pending flag survives closing the app and logout.
+      if(contextoDeUsuarioAtivo(uidSaindo)){
+        if(!await persistirLocal(false)) throw new Error('Não foi possível guardar os dados neste aparelho. Tente sair novamente.');
+      }
+      // Capture the old token before signOut. Server cleanup is best effort;
+      // Android blocks delivery locally and rotates the token before re-enabling.
+      if(window.TMyNative){
+        await window.TMySessionUI.measure('push-suspender',()=>TMyNative.call('pushSuspend',{},5000));
+        const tokenSaindo=TOKEN_PUSH_ATUAL; TOKEN_PUSH_ATUAL=null;
+        if(tokenSaindo && FUNCTIONS && AUTH?.currentUser?.uid===uidSaindo)
+          Promise.resolve().then(()=>FUNCTIONS.httpsCallable('removerDispositivoPush',{timeout:5000})({token:tokenSaindo})).catch(()=>false);
+      }else{
+        // Web has no native delivery gate. Revoke its subscription locally
+        // before logout; remote deletion must not block this local revocation.
+        const tokenSaindo=TOKEN_PUSH_ATUAL; TOKEN_PUSH_ATUAL=null;
+        if(MESSAGING && 'serviceWorker' in navigator){
+          const registro=await navigator.serviceWorker.getRegistration();
+          const sub=await registro?.pushManager?.getSubscription();
+          if(sub && !await sub.unsubscribe()) throw new Error('Não foi possível cancelar os avisos neste navegador. Tente novamente.');
+          // The browser subscription is already revoked. Avoid an asynchronous
+          // SDK delete that could unsubscribe a newly logged-in account later.
+        }
+        if(tokenSaindo && FUNCTIONS && AUTH?.currentUser?.uid===uidSaindo)
+          Promise.resolve().then(()=>FUNCTIONS.httpsCallable('removerDispositivoPush',{timeout:5000})({token:tokenSaindo})).catch(()=>false);
+      }
+      pararOuvinteNuvem();
+      if(AUTH) await window.TMySessionUI.measure('auth-sair',()=>AUTH.signOut());
+      if(AUTH?.currentUser) throw new Error('Não foi possível encerrar sua sessão. Tente novamente.');
+      SINCRONIZACAO_UID=null; SINCRONIZACAO_CONTA=null;
+      await ativarContextoAnonimo();
+      CONTA={email:null,local:true}; UID=null; EMAIL_VERIFICACAO_PENDENTE=null;
+      await persistirLocal(false);
+      go(usarAnonimo ? (ONBOARD ? 'garagem' : 'identidade') : 'conta',{sessao:true});
+      window.TMySessionUI?.mark('saida-concluida');
+      return true;
+    }catch(e){
+      // No false success if Auth or durable storage failed.
+      toast(e?.message || 'Não foi possível sair. Tente novamente.');
+      return false;
+    }finally{
+      SAINDO_CONTA=false; SAIDA_EM_CURSO=null;
+      window.TMySessionUI?.busy(false);
+      if(AUTH?.currentUser && contextoDeUsuarioAtivo(AUTH.currentUser.uid)){
+        iniciarOuvinteAssinatura(AUTH.currentUser.uid); iniciarOuvinteNuvem(AUTH.currentUser.uid);
+        registrarPushDaConta().catch(()=>false);
+      }
+    }
+  })();
+  return SAIDA_EM_CURSO;
 }
 
 function provedoresDaConta(u){
@@ -7304,7 +7436,7 @@ async function excluirConta(){
       mensagemExclusao('O modo de acesso mudou. Abra esta opção novamente para confirmar com segurança.');
       return;
     }
-    fecharConfirma(); go('bemvindo'); toast('Dados deste aparelho apagados.');
+    fecharConfirma(); go('conta'); toast('Dados deste aparelho apagados.');
     return;
   }
 
@@ -7331,7 +7463,8 @@ async function excluirConta(){
       const cred = firebase.auth.EmailAuthProvider.credential(u.email, senha);
       await u.reauthenticateWithCredential(cred);
     }else if(usaGoogle){
-      await u.reauthenticateWithPopup(new firebase.auth.GoogleAuthProvider());
+      if(window.TMyNative) await u.reauthenticateWithCredential(firebase.auth.GoogleAuthProvider.credential((await TMyNative.signIn()).idToken));
+      else await u.reauthenticateWithPopup(new firebase.auth.GoogleAuthProvider());
     }
 
     if(!NUVEM){ const e = new Error('cloud-unavailable'); e.code = 'app/cloud-unavailable'; throw e; }
@@ -7345,7 +7478,7 @@ async function excluirConta(){
     await u.delete();
     await limparDadosLocaisDaConta(u.uid);
     EXCLUINDO_CONTA = false;
-    fecharConfirma(); go('bemvindo'); toast('Conta excluída definitivamente.');
+    fecharConfirma(); go('conta'); toast('Conta excluída definitivamente.');
   }catch(e){
     /* Se a autenticação não puder ser excluída depois da remoção do documento,
        recompõe os dados para não deixar uma conta existente vazia. */
@@ -7376,7 +7509,7 @@ async function excluirConta(){
    cobrança entrar, esses campos ficarão em /assinaturas/{uid} e só o servidor
    da loja poderá escrevê-los. */
 function dadosUsuarioAtual(){
-  return { schemaVersion:2, VEIC, REGISTROS, CLIENTES, COMPROVANTES, NOTIF, USUARIO, ativo,
+  return { schemaVersion:2, VEIC, REGISTROS, CLIENTES, COMPROVANTES, VIAGENS, NOTIF, USUARIO, ativo,
            ONBOARD, CONSENT, AVISOS, em: ULTIMA_GRAVACAO || Date.now() };
 }
 
@@ -7387,6 +7520,7 @@ function estadoAtual(){
 }
 
 let FILA_NUVEM = Promise.resolve(true);
+const FILAS_NUVEM = new Map();
 let ERRO_NUVEM_AVISADO = false;
 
 function avisarFalhaNuvem(e){
@@ -7399,22 +7533,25 @@ function avisarFalhaNuvem(e){
 function enfileirarNaNuvem(uidDestino, pacote){
   /* As gravações começam imediatamente e são executadas na ordem. Isso evita
      que uma resposta antiga termine por último e substitua uma mudança nova. */
-  const tarefa = FILA_NUVEM.catch(() => false).then(async() => {
+  const epoca=EPOCA_AUTH;
+  const tarefa = (FILAS_NUVEM.get(uidDestino) || Promise.resolve(true)).catch(() => false).then(async() => {
     const atual = AUTH && AUTH.currentUser;
-    if(!NUVEM || !atual || atual.uid !== uidDestino || EXCLUINDO_CONTA ||
+    if(SAINDO_CONTA || epoca!==EPOCA_AUTH || !NUVEM || !atual || atual.uid !== uidDestino || EXCLUINDO_CONTA ||
        !contextoDeUsuarioAtivo(uidDestino)) return false;
     await NUVEM.collection('usuarios').doc(uidDestino).set(pacote, { merge:false });
     ERRO_NUVEM_AVISADO = false;
-    if(contextoDeUsuarioAtivo(uidDestino) &&
+    if(!SAINDO_CONTA && epoca===EPOCA_AUTH && contextoDeUsuarioAtivo(uidDestino) &&
        Number(pacote.em) >= (ULTIMA_GRAVACAO || 0)){
       ALTERACOES_PENDENTES = false;
       await persistirLocal(false);
     }
     return true;
   }).catch(e => {
-    avisarFalhaNuvem(e);
+    if(!SAINDO_CONTA && epoca===EPOCA_AUTH) avisarFalhaNuvem(e);
     return false;
   });
+  FILAS_NUVEM.set(uidDestino,tarefa);
+  tarefa.finally(()=>{if(FILAS_NUVEM.get(uidDestino)===tarefa)FILAS_NUVEM.delete(uidDestino);});
   FILA_NUVEM = tarefa;
   return tarefa;
 }
@@ -7435,17 +7572,17 @@ let IMPORTACAO_ANONIMA_DISPONIVEL = false;
 async function puxarDaNuvem(){
   if(!NUVEM || !UID || !contextoDeUsuarioAtivo(UID))
     return { existe:false, perfilConcluido:!!ONBOARD };
-  const uidConsulta = UID;
+  const uidConsulta = UID, epoca=EPOCA_AUTH;
   IMPORTACAO_ANONIMA_DISPONIVEL = false;
   try{
     const doc = await NUVEM.collection('usuarios').doc(uidConsulta).get();
     const atual = AUTH && AUTH.currentUser;
     /* Uma resposta de outra sessão nunca pode ser aplicada depois que a pessoa
        saiu, entrou sem conta ou trocou de usuário. */
-    if(!atual || atual.uid !== uidConsulta || !contextoDeUsuarioAtivo(uidConsulta))
+    if(SAINDO_CONTA || epoca!==EPOCA_AUTH || !atual || atual.uid !== uidConsulta || !contextoDeUsuarioAtivo(uidConsulta))
       return { existe:false, perfilConcluido:!!ONBOARD, descartado:true };
     if(!doc.exists){
-      const temCacheDaConta = (VEIC && VEIC.length) || (REGISTROS && REGISTROS.length) || CLIENTES.length || COMPROVANTES.length || ONBOARD;
+      const temCacheDaConta = (VEIC && VEIC.length) || (REGISTROS && REGISTROS.length) || CLIENTES.length || COMPROVANTES.length || VIAGENS.length || ONBOARD;
       if(temCacheDaConta){
         /* O cache já pertence a este UID: pode reconstruir o documento sem
            consultar ou misturar o espaço anônimo. */
@@ -7470,8 +7607,8 @@ async function puxarDaNuvem(){
     if(d.CONSENT) Object.assign(CONSENT, d.CONSENT);
     const resultado = { existe:true, perfilConcluido };
 
-    const temAquiDados  = (VEIC && VEIC.length) || (REGISTROS && REGISTROS.length) || CLIENTES.length || COMPROVANTES.length;
-    const temNuvemDados = (d.VEIC && d.VEIC.length) || (d.REGISTROS && d.REGISTROS.length) || (d.CLIENTES && d.CLIENTES.length) || (d.COMPROVANTES && d.COMPROVANTES.length);
+    const temAquiDados  = (VEIC && VEIC.length) || (REGISTROS && REGISTROS.length) || CLIENTES.length || COMPROVANTES.length || VIAGENS.length;
+    const temNuvemDados = (d.VEIC && d.VEIC.length) || (d.REGISTROS && d.REGISTROS.length) || (d.CLIENTES && d.CLIENTES.length) || (d.COMPROVANTES && d.COMPROVANTES.length) || (d.VIAGENS && d.VIAGENS.length);
 
     const remotoEm = Number(d.em) || 0;
     const localEm = Number(ULTIMA_GRAVACAO) || 0;
@@ -7508,8 +7645,9 @@ function aplicarEstado(d){
   if(Array.isArray(d.REGISTROS)) REGISTROS = d.REGISTROS;
   CLIENTES = Array.isArray(d.CLIENTES)?d.CLIENTES.slice(0,100):[];
   COMPROVANTES = Array.isArray(d.COMPROVANTES)?d.COMPROVANTES.slice(0,200):[];
+  VIAGENS = Array.isArray(d.VIAGENS)?d.VIAGENS.slice(0,100):[];
   if(Array.isArray(d.AVISOS))    AVISOS = d.AVISOS;
-  if(d.NOTIF) Object.assign(NOTIF, d.NOTIF);
+  if(d.NOTIF) aplicarPreferenciasNotificacoes(d.NOTIF);
   if(d.USUARIO) Object.assign(USUARIO, d.USUARIO);
   if(d.CONSENT) Object.assign(CONSENT, d.CONSENT);
   if(d.ativo === null || typeof d.ativo === 'number') ativo = d.ativo;
@@ -7526,7 +7664,7 @@ async function temDadosAnonimosParaImportar(){
     ((Array.isArray(d.VEIC) && d.VEIC.length) ||
      (Array.isArray(d.REGISTROS) && d.REGISTROS.length) ||
      (Array.isArray(d.CLIENTES) && d.CLIENTES.length) ||
-     (Array.isArray(d.COMPROVANTES) && d.COMPROVANTES.length)));
+     (Array.isArray(d.COMPROVANTES) && d.COMPROVANTES.length) || (Array.isArray(d.VIAGENS) && d.VIAGENS.length)));
 }
 
 function oferecerImportacaoAnonima(){
@@ -7557,22 +7695,7 @@ async function importarDadosAnonimosNaConta(){
 }
 
 
-async function entrarSemContaNesteAparelho(){
-  /* Mesmo que uma sessão tenha sido restaurada ao fundo, entrar sem conta
-     primeiro a encerra e só então abre o armazenamento anônimo. */
-  const uidSaindo = UID;
-  if(contextoDeUsuarioAtivo(uidSaindo)) await persistirLocal(false);
-  if(contextoDeUsuarioAtivo(uidSaindo)) await salvarNaNuvemAgora();
-  if(contextoDeUsuarioAtivo(uidSaindo)) await removerPushDaConta();
-  if(AUTH && AUTH.currentUser){ try{ await AUTH.signOut(); }catch(e){} }
-  SINCRONIZACAO_UID = null; SINCRONIZACAO_CONTA = null;
-  await ativarContextoAnonimo();
-  UID = null; CONTA = { email:null, local:true };
-  EMAIL_VERIFICACAO_PENDENTE = null;
-  obMsg('obMsgConta','');
-  await persistirLocal(false);
-  go(ONBOARD ? 'garagem' : 'identidade');
-}
+async function entrarSemContaNesteAparelho(){ return encerrarSessao(true); }
 
 function obPular(){
   confirmar('Continuar sem conta?',
@@ -7580,17 +7703,13 @@ function obPular(){
     () => entrarSemContaNesteAparelho(),
     'Continuar sem conta');
 }
-function obNomeOk(){
-  const n = $('obNome').value.trim();
-  if(n.length < 2) return obMsg('obMsgNome','Escreva seu nome para o app te chamar por ele.');
-  USUARIO.nome = n;
-  USUARIO.sobrenome = $('obSobre').value.trim();
-  obMsg('obMsgNome',''); go('termos');
-}
+function obNomeOk(){ return obConcluir(); }
 /* dois consentimentos separados: o obrigatório é contrato, o opcional é dado pessoal */
 function obTogTermos(){
   CONSENT.termos = !CONSENT.termos;
   $('obTermos').classList.toggle('on', CONSENT.termos);
+  $('obTermos').setAttribute('aria-pressed',String(CONSENT.termos));
+  if(CONSENT.termos)obMsg('obMsgNome','');
   $('obEntrar').style.opacity = CONSENT.termos ? 1 : .4;
 }
 function obConcluir(){
@@ -7598,7 +7717,11 @@ function obConcluir(){
     mostrarVerificacaoEmail(AUTH.currentUser.email);
     return;
   }
-  if(!CONSENT.termos){ toast('É preciso declarar que você tem 18 anos ou mais e aceitar os termos.'); return; }
+  const nome=$('obNome').value.trim();
+  if(nome.length<2){obMsg('obMsgNome','Escreva seu nome para o app te chamar por ele.');return;}
+  if(!CONSENT.termos){obMsg('obMsgNome','Para continuar, declare que tem 18 anos ou mais e aceite os termos de uso e a política de privacidade.');return;}
+  USUARIO.nome=nome; USUARIO.sobrenome=$('obSobre').value.trim();
+  obMsg('obMsgNome','');
   CONSENT.em = iso(HOJE);
   ONBOARD = true;
   persistir();
@@ -7617,7 +7740,7 @@ function irParaHome(){
   $('home').classList.add('off');
   const u = AUTH && AUTH.currentUser;
   if(u && contaPrecisaVerificacao(u)) mostrarVerificacaoEmail(u.email);
-  else go(ONBOARD ? 'garagem' : (u ? 'identidade' : 'bemvindo'));
+  else go(ONBOARD ? 'garagem' : (u ? 'identidade' : 'conta'));
 }
 function abrirDestinoNotificacao(endereco){
   if(!ONBOARD || EMAIL_VERIFICACAO_PENDENTE) return false;
@@ -7626,9 +7749,11 @@ function abrirDestinoNotificacao(endereco){
   if(!['/','/index.html','/app.html'].includes(destino.pathname)) return false;
   const p=destino.searchParams,rota=p.get('abrir');
   if(rota==='gastos'){go('gastos');return true;}
+  if(rota==='planos'){go('planos');return true;}
   if(rota!=='avisos')return false;
   const vi=p.get('veic'),itemId=p.get('item'),parte=p.get('parte');
   const v=/^\d{1,6}$/.test(vi||'')?VEIC[Number(vi)]:null;
+  if(itemId==='atualizar_km'){go('garagem');if(v&&!v.inativo)abrirOdo(Number(vi));return true;}
   const item=v&&!v.inativo&&Array.isArray(v.itens)?v.itens.find(i=>i.id===itemId):null;
   if(!item || (parte && (!Array.isArray(item.partes)||!item.partes.some(i=>i.id===parte)))){go('avisos');return true;}
   abrirPainel(Number(vi));
@@ -7639,7 +7764,7 @@ function abrirApp(){
   $('home').classList.add('off');
   if(EMAIL_VERIFICACAO_PENDENTE) mostrarVerificacaoEmail(EMAIL_VERIFICACAO_PENDENTE);
   else if(AUTH && AUTH.currentUser) go(ONBOARD ? 'garagem' : 'identidade');
-  else go(ONBOARD ? 'garagem' : 'bemvindo');
+  else go(ONBOARD ? 'garagem' : 'conta');
 }
 setInterval(pintarRelogio, 30000);
 
@@ -7658,7 +7783,7 @@ function addAviso(o,notificar=true){
   /* Datas/gastos de contas sincronizadas são enviados no resumo das 09h.
      Mantém a lista interna sem disparar novamente ao abrir ou salvar no app.
      KM (após alterar o odômetro) e o modo local continuam independentes. */
-  const resumoServidor=['data','gasto'].includes(aviso.tipo) &&
+  const resumoServidor=['data','gasto','trial'].includes(aviso.tipo) &&
     ((AUTH && AUTH.currentUser) || (CONTA && CONTA.email && !CONTA.local));
   if(notificar && !resumoServidor)notificarNoCelular(aviso);
   return true;
@@ -7672,8 +7797,8 @@ function pecasDe(it){
 
 /* varredura por prazo — roda ao abrir o app e depois de cada registro */
 function varrerPrazos(){
-  if(!NOTIF.nGeral || !NOTIF.nData) return 0;
   let novos = varrerGastos();
+  if(!NOTIF.nGeral || !NOTIF.nData) return novos;
   ativos().forEach(({v, i:vi}) => {          /* veículo guardado não avisa */
     (v.itens||[]).forEach(it => {
       if(!it.imes) return;
@@ -7699,14 +7824,14 @@ function varrerPrazos(){
 }
 
 function limparAvisosGastos(){
-  AVISOS=AVISOS.filter(a=>a.tipo!=='gasto'||REGISTROS.some(r=>r.id===a.registroId&&r.pago===false&&r.lembrete&&r.vencimento===a.vencimento&&VEIC[r.veic]&&!VEIC[r.veic].inativo));
+  AVISOS=AVISOS.filter(a=>a.tipo!=='gasto'||REGISTROS.some(r=>r.id===a.registroId&&r.pago===false&&avisoGastoAtivo(r.tipo)&&r.vencimento===a.vencimento&&VEIC[r.veic]&&!VEIC[r.veic].inativo));
 }
 function varrerGastos(){
   limparAvisosGastos();
-  if(!NOTIF.nGeral||!NOTIF.nData)return 0;
+  if(!NOTIF.nGeral)return 0;
   let novos=0;const hoje=iso(new Date());
   REGISTROS.forEach(r=>{
-    if(!r.id||r.pago!==false||r.lembrete!==true||!TMyGastos.AGENDAVEIS.includes(r.tipo)||!VEIC[r.veic]||VEIC[r.veic].inativo)return;
+    if(!r.id||r.pago!==false||!avisoGastoAtivo(r.tipo)||!TMyGastos.AGENDAVEIS.includes(r.tipo)||!VEIC[r.veic]||VEIC[r.veic].inativo)return;
     const fase=TMyGastos.fase(r.vencimento,hoje);if(!fase)return;
     novos+=addAviso({k:`gasto|${r.id}|${r.vencimento}|${fase}`,tipo:'gasto',registroId:r.id,vencimento:r.vencimento,veic:r.veic,cl:fase==='vence-hoje'?'bad':'warn',titulo:TIPOS_GASTO[r.tipo].nome,texto:`${brl(r.valor)} ${fase==='vence-hoje'?'vence hoje':'vence em 7 dias'}. Confira em Gastos e marque como pago após quitar.`,url:'./?abrir=gastos'})?1:0;
   });return novos;
@@ -7723,7 +7848,7 @@ function varrerPendencias(){
     }).length;
     const k = `${vi}|pendencias`;
     const idx = AVISOS.findIndex(a => a.k === k);
-    if(!pend || !NOTIF.nGeral){ if(idx >= 0) AVISOS.splice(idx, 1); return; }
+    if(!pend || !NOTIF.nGeral || !NOTIF.nData){ if(idx >= 0) AVISOS.splice(idx, 1); return; }
     const texto = `${pend} ${pend===1 ? 'item ainda sem registro' : 'itens ainda sem registro'}. Informe a última troca de cada um para o app começar a avisar você na hora certa.`;
     if(idx >= 0){ AVISOS[idx].texto = texto; return; }
     AVISOS.unshift({ k, veic:vi, tipo:'pendencia', cl:'warn',
@@ -7735,7 +7860,7 @@ function varrerPendencias(){
 
 /* varredura por km — só no momento em que o odômetro é atualizado */
 function varrerKm(vi, kmNovo, notificar=true){
-  if(!NOTIF.nGeral || !NOTIF.nKm) return 0;
+  if(!NOTIF.nGeral || !NOTIF.nData) return 0;
   const v = VEIC[vi]; if(!v || v.inativo) return 0;
   let novos = 0;
   (v.itens||[]).forEach(it => {
@@ -7762,12 +7887,12 @@ function varrerTrial(){
   if(dias < 1) return;
   if(dias === 1 && !TRIAL.av1){
     TRIAL.av1 = true;
-    if(addAviso({ k:'trial-ultimo-dia', veic:'plano', cl:'warn',
+    if(addAviso({ k:'trial-ultimo-dia', tipo:'trial', veic:'plano', cl:'warn',
       titulo:'Último dia do teste grátis',
       texto:'Hoje é o último dia do teste grátis do Premium. Amanhã sua conta volta ao plano grátis; depois você decide se quer assinar.' })) persistir();
   } else if(dias <= 3 && !TRIAL.av3){
     TRIAL.av3 = true;
-    if(addAviso({ k:'trial-3-dias', veic:'plano', cl:'warn',
+    if(addAviso({ k:'trial-3-dias', tipo:'trial', veic:'plano', cl:'warn',
       titulo:'Teste grátis chegando ao fim',
       texto:'Faltam ' + dias + ' dias para o fim do teste grátis do Premium. Quando terminar, sua conta volta ao plano grátis e você poderá decidir se quer assinar.' })) persistir();
   }
@@ -7906,6 +8031,8 @@ function fecharFolhas(){
 const CHAVE_LEGADA = 'tmycar:dados:v1';
 const PREFIXO_CHAVE = 'tmycar:dados:v2';
 const CHAVE_ANONIMA = `${PREFIXO_CHAVE}:anonimo`;
+const CHAVE_SESSAO_LOCAL = `${PREFIXO_CHAVE}:ultima-sessao`;
+let SESSAO_LOCAL_ABERTA = null;
 const chaveDoUsuario = uid => `${PREFIXO_CHAVE}:usuario:${uid}`;
 let CHAVE_ATIVA = CHAVE_ANONIMA;
 let CONTEXTO_LOCAL = 'anon';
@@ -7931,7 +8058,7 @@ function enfileirarMudancaContexto(acao){
 }
 /* Suba este número a cada publicação. Ele aparece em Ajustes e é o que
    permite saber qual versão a pessoa está usando quando ela relatar algo. */
-const VERSAO_APP = '1.6.18-web.20261025';
+const VERSAO_APP = '1.6.34-web.20261112';
 let ONBOARD = false;
 let carregado = false;
 
@@ -7969,13 +8096,13 @@ function resetarEstadoEmMemoria(){
     clearTimeout(TIMER_DOWNGRADE); TIMER_DOWNGRADE = null;
   }
   if(typeof fecharDowngrade === 'function') fecharDowngrade();
-  VEIC = []; REGISTROS = []; AVISOS = []; CLIENTES = []; COMPROVANTES = [];
+  VEIC = []; REGISTROS = []; AVISOS = []; CLIENTES = []; COMPROVANTES = []; VIAGENS = [];
   ativo = null; veicSel = null;
   PLANO = 'free'; CICLO = 'anual';
   TRIAL = { fim:null, usado:false, av3:false, av1:false };
   PLANO_ATE = null; PLANO_AGENDADO = null;
   ASSINATURA_CARREGADA = false; ASSINATURA_IMPRESSAO = '';
-  NOTIF.nGeral = true; NOTIF.nData = true; NOTIF.nKm = true;
+  ['nGeral',...CATEGORIAS_NOTIF].forEach(k=>NOTIF[k]=true);
   USUARIO.nome = ''; delete USUARIO.sobrenome;
   ONBOARD = false; CONSENT = { termos:false, em:null };
   CONTA = { email:null, local:true };
@@ -7990,10 +8117,11 @@ function aplicarEstadoLocalCompleto(d){
   if(Array.isArray(d.REGISTROS))  REGISTROS = d.REGISTROS;
   if(Array.isArray(d.CLIENTES)) CLIENTES = d.CLIENTES.slice(0,100);
   if(Array.isArray(d.COMPROVANTES)) COMPROVANTES = d.COMPROVANTES.slice(0,200);
+  if(Array.isArray(d.VIAGENS)) VIAGENS = d.VIAGENS.slice(0,100);
   if(Array.isArray(d.AVISOS))     AVISOS = d.AVISOS;
   /* PLANO/CICLO/TRIAL de versões anteriores são ignorados. Esses valores
      locais causavam exatamente a divergência entre Safari e Chrome. */
-  if(d.NOTIF) Object.assign(NOTIF, d.NOTIF);
+  if(d.NOTIF) aplicarPreferenciasNotificacoes(d.NOTIF);
   if(d.USUARIO) Object.assign(USUARIO, d.USUARIO);
   if(d.CONSENT) Object.assign(CONSENT, d.CONSENT);
   if(d.CONTA) Object.assign(CONTA, d.CONTA);
@@ -8002,6 +8130,39 @@ function aplicarEstadoLocalCompleto(d){
   ULTIMA_GRAVACAO = Number(d.em) || 0;
   ALTERACOES_PENDENTES = d.PENDENTE_NUVEM === true;
   migrarItens(); corrigirAtivo();
+}
+
+/* Local reopening never authenticates a user or grants subscription rights.
+   Only a marker from a verified Auth observer may choose an existing UID cache. */
+function lembrarSessaoLocal(u){
+  if(!u || contaPrecisaVerificacao(u) || AUTH?.currentUser?.uid!==u.uid)return;
+  try{localStorage.setItem(CHAVE_SESSAO_LOCAL,JSON.stringify({uid:u.uid,email:u.email||null}));}catch(e){}
+}
+function esquecerSessaoLocal(){
+  if(UID)window.TMyPlanDisplay?.clear(UID);
+  SESSAO_LOCAL_ABERTA=null;
+  try{localStorage.removeItem(CHAVE_SESSAO_LOCAL);}catch(e){}
+}
+async function restaurarSessaoLocal(){
+  if(!window.TMyNative)return false;
+  try{
+    const session=JSON.parse(localStorage.getItem(CHAVE_SESSAO_LOCAL)||'null');
+    if(!session || typeof session.uid!=='string' || !session.uid || session.uid.length>128)return false;
+    const d=await lerEstadoLocal(chaveDoUsuario(session.uid));
+    if(!d || d.ONBOARD!==true || d.CONTA?.local!==false || d.CONTA.email!==session.email)return false;
+    CHAVE_ATIVA=chaveDoUsuario(session.uid);CONTEXTO_LOCAL=`uid:${session.uid}`;
+    aplicarEstadoLocalCompleto(d);UID=session.uid;CONTA={email:session.email,local:false};
+    SESSAO_LOCAL_ABERTA=session.uid;
+    window.TMySessionUI?.mark('cache-conta-pronto');
+    return true;
+  }catch(e){return false;}
+}
+function liberarAberturaLocal(){
+  $('home').classList.add('off');go('garagem');
+  ABERTURA_CONCLUIDA=true;
+  window.TMySessionUI?.mark('garagem-ou-entrada-pronta');
+  window.dispatchEvent(new Event('tmycar:rota-pronta'));
+  window.dispatchEvent(new Event('tmycar:pronto'));
 }
 
 async function ativarContextoUsuario(u){
@@ -8043,6 +8204,7 @@ async function ativarContextoUsuario(u){
 }
 
 async function ativarContextoAnonimo(){
+  esquecerSessaoLocal();
   return enfileirarMudancaContexto(async() => {
     IMPORTACAO_ANONIMA_DISPONIVEL = false;
     if(CONTEXTO_LOCAL === 'anon'){
@@ -8073,6 +8235,12 @@ async function persistirLocal(marcarAlteracao=true){
     ALTERACOES_PENDENTES = true;
   }
   try{
+    VEIC.forEach(v => {
+      if(v && Number.isFinite(v.km) && v.km>=0 &&
+         (!Number.isFinite(v.kmAtualizadoEm) || v.kmAtualizadoEm<=0 || v.kmLembreteValor!==v.km)){
+        v.kmAtualizadoEm=Date.now(); v.kmLembreteValor=v.km;
+      }
+    });
     const d = estadoAtual();
     d.em = ULTIMA_GRAVACAO;
     d.CONTA = CONTEXTO_LOCAL === 'anon'
@@ -8124,6 +8292,7 @@ document.addEventListener('visibilitychange', () => {
 window.addEventListener('online', sincronizarAoRetomar);
 
 async function carregar(){
+  try{localStorage.removeItem("tmycar:garage-preview:v1");}catch(e){}
   try{
     let d = await lerEstadoLocal(CHAVE_ANONIMA);
     if(d){
@@ -8145,6 +8314,7 @@ async function carregar(){
     }
     ['nGeral','nData','nKm'].forEach(k => $(k) && $(k).classList.toggle('on', !!NOTIF[k]));
   }catch(e){ /* primeira abertura ou storage indisponível */ }
+  const aberturaLocal=await restaurarSessaoLocal();
   carregado = true;
   const firebaseAtivo = iniciarFirebase();
   migrarItens();
@@ -8155,10 +8325,20 @@ async function carregar(){
   pintarSino();
   pintarGaragem();
   pintarRelogio();
-  /* Não decide entre Garagem e Entrar antes de o Auth consultar o estado
-     persistido. Atualizar a página deve manter a mesma conta e a mesma tela. */
-  if(firebaseAtivo) await aguardarRestauracaoAuth();
+  if(aberturaLocal)liberarAberturaLocal();
+  /* A última conta confirmada pode usar seu próprio cache local. A nuvem
+     continua exigindo Auth, e sua confirmação não interrompe a tela aberta. */
+  try{
+    if(firebaseAtivo) await aguardarRestauracaoAuth();
+    else if(location.protocol==='https:') throw new Error('Serviço de conta indisponível.');
+  }catch(e){ window.TMySessionUI?.bootError(); return; }
+  if(SAINDO_CONTA) return;
   const usuarioRestaurado = AUTH && AUTH.currentUser;
+  if(aberturaLocal && SESSAO_LOCAL_ABERTA && usuarioRestaurado?.uid===SESSAO_LOCAL_ABERTA && !contaPrecisaVerificacao(usuarioRestaurado)){
+    SESSAO_LOCAL_ABERTA=null;
+    if(abrirDestinoNotificacao(window.TMYCAR_DESTINO_PUSH || location.href))window.TMYCAR_DESTINO_PUSH=null;
+    return;
+  }
   /* A demonstração do celular não faz parte do produto publicado. A primeira
      visita abre em Começar; uma conta restaurada abre direto na Garagem. */
   $('home').classList.add('off');
@@ -8168,15 +8348,18 @@ async function carregar(){
     else
       go(ONBOARD ? 'garagem' : 'identidade');
   }else{
-    go(ONBOARD ? 'garagem' : 'bemvindo');
+    go(ONBOARD ? 'garagem' : (aberturaLocal?'conta':'conta'));
   }
   if(abrirDestinoNotificacao(window.TMYCAR_DESTINO_PUSH || location.href))window.TMYCAR_DESTINO_PUSH=null;
   window.dispatchEvent(new Event('tmycar:rota-pronta'));
+  ABERTURA_CONCLUIDA=true;
+  window.TMySessionUI?.mark('garagem-ou-entrada-pronta');
   window.dispatchEvent(new Event('tmycar:pronto'));
 }
 
 /* ================= PWA ================= */
 function obterRegistroPwa(){
+  if(window.TMyNative) return Promise.resolve({showNotification:(title,options)=>TMyNative.notify(title,options)});
   if(!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol))
     return Promise.resolve(null);
   if(!REGISTRO_PWA_PROMESSA){
@@ -8191,6 +8374,7 @@ function obterRegistroPwa(){
   return REGISTRO_PWA_PROMESSA;
 }
 function registrarPwa(){
+  if(window.TMyNative) return;
   if(!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
   window.addEventListener('load', ()=>obterRegistroPwa());
 }
@@ -8202,6 +8386,14 @@ navigator.serviceWorker && navigator.serviceWorker.addEventListener('message', e
 window.addEventListener('offline', ()=>toast('Você está sem internet. Os dados salvos neste aparelho continuam disponíveis.'));
 window.addEventListener('online', ()=>toast('Conexão restabelecida.'));
 registrarPwa();
+if(window.TMyNative) TMyNative.configure(()=>({
+  account:AUTH && AUTH.currentUser && !CONTA.local ? AUTH.currentUser.uid : '',
+  free:!!(carregado && AUTH && AUTH.currentUser && contextoDeUsuarioAtivo(AUTH.currentUser.uid) && !CONTA.local
+    && ASSINATURA_CARREGADA && PLANO==='free' && CICLO!=='teste' && !(Number(TRIAL.fim)>Date.now())),
+  safe:document.visibilityState==='visible' && !ATIVANDO_ASSINATURA && !ATIVANDO_TESTE
+    && !document.querySelector('[id$="Bg"].on') && !document.querySelector('input:focus,textarea:focus,select:focus'),
+  nav:!$('nav').classList.contains('hidden'), screen:telaAtual()
+}));
 /* Ads remain optional: old Android builds and normal browsers have no native channel. */
 const ANUNCIOS_TWA = typeof TMyAdmob==='function' ? TMyAdmob({
   origin:location.origin,
@@ -8217,9 +8409,10 @@ const ANUNCIOS_TWA = typeof TMyAdmob==='function' ? TMyAdmob({
       && ['garagem','painel','servicos','corrida'].includes(telaAtual()) && !document.querySelector('[id$="Bg"].on')
   }),
   userActive:()=>!!(navigator.userActivation && navigator.userActivation.isActive),
-  navigate:url=>{ location.href=url; },
+  navigate:url=>{ if(window.TMyNative) TMyNative.openAd(url); else location.href=url; },
   privacyChanged:visible=>{ $('cdPrivacidadeAnuncios').hidden=!visible; },
-  listen:handler=>{ window.addEventListener('message',handler); return ()=>window.removeEventListener('message',handler); },
+  listen:handler=>{
+    if(window.TMyNative) return TMyNative.connectAds(handler); window.addEventListener('message',handler); return ()=>window.removeEventListener('message',handler); },
   setTimeout:(fn,ms)=>setTimeout(fn,ms), clearTimeout:id=>clearTimeout(id),
   setInterval:(fn,ms)=>setInterval(fn,ms), clearInterval:id=>clearInterval(id)
 }) : null;
@@ -8237,10 +8430,10 @@ function pintarLancamentos(){
 }
 var FERRAMENTAS = typeof TMyFerramentasUI==='function' ? TMyFerramentasUI({
   go, notify:toast,
-  state:()=>({veiculos:VEIC,plano:PLANO,pending:planoDaContaPendente(),clientes:CLIENTES,comprovantes:COMPROVANTES}),
+  state:()=>({veiculos:VEIC,plano:PLANO,pending:planoDaContaPendente(),clientes:CLIENTES,comprovantes:COMPROVANTES,viagens:VIAGENS}),
   saveTools:salvarDadosFerramentas,
   receiptSaved:()=>{if(document.activeElement?.blur)document.activeElement.blur();if(ANUNCIOS_TWA)ANUNCIOS_TWA.saved({persisted:true,action:'receipt'});},
-  confirm:(title,text,action)=>confirmar(title,text,action,'Excluir'),
+  confirm:(title,text,action,label='Excluir')=>confirmar(title,text,action,label),
   chooseVehicle:abrirDowngrade,
   openVehicle:i=>{
     conferirTeste();

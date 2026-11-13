@@ -1,0 +1,1 @@
+Inter, IBM Plex Mono e Sora: arquivos WOFF2 obtidos da Google Fonts CSS API e fonts.gstatic.com em 2026-11-05. Subconjuntos latin e latin-ext. Fontes distribuidas sob SIL Open Font License 1.1; licencas incluidas nesta pasta. A copia local evita depender da rede para iniciar o aplicativo.
