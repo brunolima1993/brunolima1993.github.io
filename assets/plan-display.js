@@ -1,6 +1,9 @@
 /* Presentation only: never used to authorize purchases, ads, or Premium actions. */
 (function(root){
-  const prefix='tmycar:plan-display:v1:', maxAge=24*60*60*1000;
+  /* Presentation cache only: it never grants Premium or changes limits.
+     Keep a confirmed plan visible for a week so reopening after a few days
+     does not wait for Auth/App Check/Firestore before showing the garage. */
+  const prefix='tmycar:plan-display:v1:', maxAge=7*24*60*60*1000;
   function read(uid,local=false,now=Date.now()){
     if(local||!uid)return null;
     try{
